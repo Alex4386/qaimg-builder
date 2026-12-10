@@ -1,0 +1,1474 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="qaimg-builder: cloud-init images with qemu-guest-agent, for OpenStack, Proxmox VE and more">
+  <title>qaimg-builder</title>
+  <desc>Banner with the qaimg-builder wordmark and description on the left, and a dot-matrix of a stack of disk images in front of a cloud on the right. Colors adapt to light and dark page themes.</desc>
+  <metadata id="banner-maker"><![CDATA[{"version":1,"width":1280,"height":420,"title":"qaimg-builder","ruby":"","desc":"Cloud-init images with qemu-guest-agent,\nfor OpenStack, Proxmox VE and more.","lineHeight":28,"ariaLabel":"qaimg-builder: cloud-init images with qemu-guest-agent, for OpenStack, Proxmox VE and more","description":"Banner with the qaimg-builder wordmark and description on the left, and a dot-matrix of a stack of disk images in front of a cloud on the right. Colors adapt to light and dark page themes.","styles":{"title":{"x":64,"y":188,"size":72,"weight":700,"tracking":-0.03,"light":"#18181b","dark":"#fafafa","font":{"source":"builtin"},"features":[],"fallbackFeatures":[]},"ruby":{"x":68,"y":208,"size":22,"weight":500,"tracking":0.04,"light":"#71717a","dark":"#a1a1aa","font":{"source":"builtin"},"features":[],"fallbackFeatures":[]},"desc":{"x":64,"y":248,"size":22,"weight":400,"tracking":0,"light":"#3f3f46","dark":"#d4d4d8","font":{"source":"builtin"},"features":[],"fallbackFeatures":[]}},"spacing":8,"layers":[{"name":"cloud","light":"#4a4a4a","dark":"#f4f4f5","edgeR":1.8,"edgeO":0.78,"innerR":1.4,"innerO":0.18,"bitmap":"160x53:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAA4P8AAAAAAAAAAAAAAAAAAAAAAADw/wEAAAAAAAAAAAAAAAAAAAAAAPj/AwAAAAAAAAAAAAAAAAAAAAAA/P8HAAAAAAAAAAAAAAAAAAAAAAD+/w8AAAAAAAAAAAAAAAAAAAAAAP7/7wMAAAAAAAAAAAAAAAAAAAAA////DwAAAAAAAAAAAAAAAAAAAAD///8/AAAAAAAAAAAAAAAAAAAAAP///z8AAAAAAAAAAAAAAAAAAADw////fwAAAAAAAAAAAAAAAAAAAPz///9/AAAAAAAAAAAAAAAAAAAA/v////8AAAAAAAAAAAAAAAAAAAD//////wAAAAAAAAAAAAAAAAAAAP//////AAAAAAAAAAAAAAAAAACA//////8AAAAAAAAAAAAAAAAAAKD//////wMAAAAAAAAAAAAAAAAA/P//////BwAAAAAAAAAAAAAAAAD+//////8HAAAAAAAAAAAAAAAAAP7//////wcAAAAAAAAAAAAAAAAA/v//////DwAAAAAAAAAAAAAAAAD///////8HAAAAAAAAAAAAAAAAAP7//////wcAAAAAAAAAAAAAAAAA/v//////BwAAAAAAAAAAAAAAAAD+//////8DAAAAAAAAAAAAAAAAAPz/////fwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==","dx":0,"dy":0,"visible":true,"falloff":1.5,"edgeUpper":false,"edgeLower":true,"edgeBanner":false,"diagonal":true,"effects":[{"kind":"mask","on":true,"bitmap":"160x53:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///////8HAAAAAAAAAAAAAAAAAP7//////wcAAAAAAAAAAAAAAAAA/v//////BwAAAAAAAAAAAAAAAAD+//////8DAAAAAAAAAAAAAAAAAPz/////fwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==","o":1.15,"r":1,"tone":-0.4,"light":"","dark":""},{"kind":"mask","on":true,"bitmap":"160x53:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAAAAAAAAAAAA4H8AAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAPgfAAAAAAAAAAAAAAAAAAAAAAAA/A8AAAAAAAAAAAAAAAAAAAAAAAD+BwAAAAAAAAAAAAAAAAAAAAAAAP4D4AMAAAAAAAAAAAAAAAAAAAAA/wH4BwAAAAAAAAAAAAAAAAAAAAD/AP4DAAAAAAAAAAAAAAAAAAAAAH8A/gEAAAAAAAAAAAAAAAAAAADwPwD/AAAAAAAAAAAAAAAAAAAAAPwfAH8AAAAAAAAAAAAAAAAAAAAA/g+APwAAAAAAAAAAAAAAAAAAAAB/B4AfAAAAAAAAAAAAAAAAAAAAAD8CgA8AAAAAAAAAAAAAAAAAAACAHwCAB0AAAAAAAAAAAAAAAAAAAKAPAIAD+AAAAAAAAAAAAAAAAAAA/AcAAAF8AAAAAAAAAAAAAAAAAAC+AwAAADwAAAAAAAAAAAAAAAAAAJ4BAAAAHAAAAAAAAAAAAAAAAAAADgAAAAAOAAAAAAAAAAAAAAAAAAAHAAAAAAQAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==","o":1.25,"r":1.03,"tone":0.3,"light":"","dark":""},{"kind":"noise","on":true,"o":0.15,"r":0.03,"seed":2}]},{"name":"disks","light":"#059669","dark":"#34d399","edgeR":2.1,"edgeO":0.95,"innerR":1.7,"innerO":0.42,"bitmap":"160x53:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPz/AQAAAAAAAAAAAAAAAAAAAACA//8PAAAAAAAAAAAAAAAAAAAAAOD//z8AAAAAAAAAAAAAAAAAAAAA8P//fwAAAAAAAAAAAAAAAAAAAADw//9/AAAAAAAAAAAAAAAAAAAAAPD//38AAAAAAAAAAAAAAAAAAAAA8P//fwAAAAAAAAAAAAAAAAAAAADw//9/AAAAAAAAAAAAAAAAAAAAAPD//38AAAAAAAAAAAAAAAAAAAAA8P//fwAAAAAAAAAAAAAAAAAAAADw//9/AAAAAAAAAAAAAAAAAAAAAPD//38AAAAAAAAAAAAAAAAAAAAA8P//fwAAAAAAAAAAAAAAAAAAAADw//9/AAAAAAAAAAAAAAAAAAAAAPD//38AAAAAAAAAAAAAAAAAAAAA8P//fwAAAAAAAAAAAAAAAAAAAADw//9/AAAAAAAAAAAAAAAAAAAAAPD//38AAAAAAAAAAAAAAAAAAAAA8P//fwAAAAAAAAAAAAAAAAAAAADw//9/AAAAAAAAAAAAAAAAAAAAAPD//38AAAAAAAAAAAAAAAAAAAAA8P//fwAAAAAAAAAAAAAAAAAAAADw//9/AAAAAAAAAAAAAAAAAAAAAPD//38AAAAAAAAAAAAAAAAAAAAA8P//fwAAAAAAAAAAAAAAAAAAAADg//8/AAAAAAAAAAAAAAAAAAAAAID//w8AAAAAAAAAAAAAAAAAAAAAAPz/AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==","dx":0,"dy":0,"visible":true,"falloff":1.5,"edgeUpper":false,"edgeLower":true,"edgeBanner":false,"diagonal":true,"effects":[{"kind":"mask","on":true,"bitmap":"160x53:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAAAAAAAAAAMAHAAAAAAAAAAAAAAAAAAAAAAAAwAcAAAAAAAAAAAAAAAAAAAAAAADABwAAAAAAAAAAAAAAAAAAAAAAAMAHAAAAAAAAAAAAAAAAAAAAAAAAwAcAAAAAAAAAAAAAAAAAAAAAAADABwAAAAAAAAAAAAAAAAAAAAAAAMAHAAAAAAAAAAAAAAAAAAAAAAAAwAcAAAAAAAAAAAAAAAAAAAAAAADABwAAAAAAAAAAAAAAAAAAAAAAAMAHAAAAAAAAAAAAAAAAAAAAAAAAwAcAAAAAAAAAAAAAAAAAAAAAAADABwAAAAAAAAAAAAAAAAAAAAAAAMAHAAAAAAAAAAAAAAAAAAAAAAAAwAcAAAAAAAAAAAAAAAAAAAAAAADABwAAAAAAAAAAAAAAAAAAAAAAAMAHAAAAAAAAAAAAAAAAAAAAAAAAwAcAAAAAAAAAAAAAAAAAAAAAAADABwAAAAAAAAAAAAAAAAAAAAAAAMAHAAAAAAAAAAAAAAAAAAAAAAAAwAcAAAAAAAAAAAAAAAAAAAAAAADAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==","o":1.05,"r":1,"tone":-0.25,"light":"","dark":""},{"kind":"mask","on":true,"bitmap":"160x53:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==","o":1.1,"r":1,"tone":-0.5,"light":"","dark":""},{"kind":"mask","on":true,"bitmap":"160x53:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAAAAAAAAAAAA8AMAAAAAAAAAAAAAAAAAAAAAAADwAwAAAAAAAAAAAAAAAAAAAAAAAPADAAAAAAAAAAAAAAAAAAAAAAAA8AMAAAAAAAAAAAAAAAAAAAAAAADwAwAAAAAAAAAAAAAAAAAAAAAAAPADAAAAAAAAAAAAAAAAAAAAAAAA8AMAAAAAAAAAAAAAAAAAAAAAAADwAwAAAAAAAAAAAAAAAAAAAAAAAPADAAAAAAAAAAAAAAAAAAAAAAAA8AMAAAAAAAAAAAAAAAAAAAAAAADwAwAAAAAAAAAAAAAAAAAAAAAAAPADAAAAAAAAAAAAAAAAAAAAAAAA8AMAAAAAAAAAAAAAAAAAAAAAAADwAwAAAAAAAAAAAAAAAAAAAAAAAPADAAAAAAAAAAAAAAAAAAAAAAAA8AMAAAAAAAAAAAAAAAAAAAAAAADwAwAAAAAAAAAAAAAAAAAAAAAAAPADAAAAAAAAAAAAAAAAAAAAAAAA8AMAAAAAAAAAAAAAAAAAAAAAAADgAwAAAAAAAAAAAAAAAAAAAAAAAIADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==","o":1.2,"r":1.02,"tone":0.2,"light":"","dark":""},{"kind":"mask","on":true,"bitmap":"160x53:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPz/AQAAAAAAAAAAAAAAAAAAAACA//8PAAAAAAAAAAAAAAAAAAAAAOD//z8AAAAAAAAAAAAAAAAAAAAA8P//fwAAAAAAAAAAAAAAAAAAAADg//8/AAAAAAAAAAAAAAAAAAAAAID//w8AAAAAAAAAAAAAAAAAAAAAAPz/AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==","o":1.5,"r":1.04,"tone":0.3,"light":"","dark":""},{"kind":"mask","on":true,"bitmap":"160x53:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAQAAAAAAAAAAAAAAAAAAAAAAgAAAgAAAAAAAAAAAAAAAAAAAAAMABABwAAAAAAAAAAAAAAAAAAAAAAP/9BwAAAAAAAAAAAAAAAAAAAAAA4D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAABAAAAAAAAAAAAAAAAAAAAAACAAACAAAAAAAAAAAAAAAAAAAAAAwAEAHAAAAAAAAAAAAAAAAAAAAAAA//0HAAAAAAAAAAAAAAAAAAAAAADgPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAEAAAAAAAAAAAAAAAAAAAAAAIAAAIAAAAAAAAAAAAAAAAAAAAADAAQAcAAAAAAAAAAAAAAAAAAAAAAD//QcAAAAAAAAAAAAAAAAAAAAAAOA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==","o":3.2,"r":1.1,"tone":0,"light":"","dark":""},{"kind":"noise","on":true,"o":0.12,"r":0.03,"seed":5}]},{"name":"leds","light":"#16a34a","dark":"#86efac","edgeR":2.2,"edgeO":1,"innerR":2.2,"innerO":1,"bitmap":"160x53:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==","dx":0,"dy":0,"visible":true,"falloff":1.5,"edgeUpper":false,"edgeLower":true,"edgeBanner":false,"diagonal":true,"effects":[]}]}]]></metadata>
+  <style type="text/css"><![CDATA[
+    .cloud { fill: #4a4a4a; }
+    .disks { fill: #059669; }
+    .leds { fill: #16a34a; }
+    .cloud--m0 { fill: #4a4a4a; fill: color-mix(in srgb, #4a4a4a, black 40%); }
+    .cloud--m1 { fill: #4a4a4a; fill: color-mix(in srgb, #4a4a4a, white 30%); }
+    .disks--m0 { fill: #059669; fill: color-mix(in srgb, #059669, black 25%); }
+    .disks--m1 { fill: #059669; fill: color-mix(in srgb, #059669, black 50%); }
+    .disks--m2 { fill: #059669; fill: color-mix(in srgb, #059669, white 20%); }
+    .disks--m3 { fill: #059669; fill: color-mix(in srgb, #059669, white 30%); }
+    .title { fill: #18181b; font-family: "Pretendard JP", "PretendardJP", ui-sans-serif, system-ui, sans-serif; font-size: 72px; font-weight: 700; letter-spacing: -0.03em; }
+    .ruby { fill: #71717a; font-family: "Pretendard JP", "PretendardJP", ui-sans-serif, system-ui, sans-serif; font-size: 22px; font-weight: 500; letter-spacing: 0.04em; }
+    .desc { fill: #3f3f46; font-family: "Pretendard JP", "PretendardJP", ui-sans-serif, system-ui, sans-serif; font-size: 22px; font-weight: 400; letter-spacing: 0em; }
+    @media (prefers-color-scheme: dark) {
+      .cloud { fill: #f4f4f5; }
+      .disks { fill: #34d399; }
+      .leds { fill: #86efac; }
+      .cloud--m0 { fill: #f4f4f5; fill: color-mix(in srgb, #f4f4f5, black 40%); }
+      .cloud--m1 { fill: #f4f4f5; fill: color-mix(in srgb, #f4f4f5, white 30%); }
+      .disks--m0 { fill: #34d399; fill: color-mix(in srgb, #34d399, black 25%); }
+      .disks--m1 { fill: #34d399; fill: color-mix(in srgb, #34d399, black 50%); }
+      .disks--m2 { fill: #34d399; fill: color-mix(in srgb, #34d399, white 20%); }
+      .disks--m3 { fill: #34d399; fill: color-mix(in srgb, #34d399, white 30%); }
+      .title { fill: #fafafa; }
+      .ruby { fill: #a1a1aa; }
+      .desc { fill: #d4d4d8; }
+    }
+  ]]></style>
+  <g id="copy" class="copy">
+    <text class="title" x="64" y="188">qaimg-builder</text>
+    <text class="desc" x="64" y="248">
+    <tspan x="64" dy="0">Cloud-init images with qemu-guest-agent,</tspan>
+    <tspan x="64" dy="28">for OpenStack, Proxmox VE and more.</tspan>
+    </text>
+  </g>
+<g id="layer-cloud">
+<circle class="cloud cloud--m1" cx="1020" cy="68" r="1.81" opacity="0.866"/>
+<circle class="cloud cloud--m1" cx="1028" cy="68" r="1.83" opacity="0.905"/>
+<circle class="cloud cloud--m1" cx="1036" cy="68" r="1.88" opacity="1"/>
+<circle class="cloud cloud--m1" cx="1044" cy="68" r="1.89" opacity="1"/>
+<circle class="cloud cloud--m1" cx="1052" cy="68" r="1.86" opacity="1"/>
+<circle class="cloud cloud--m1" cx="1060" cy="68" r="1.82" opacity="0.881"/>
+<circle class="cloud cloud--m1" cx="1068" cy="68" r="1.9" opacity="1"/>
+<circle class="cloud cloud--m1" cx="1004" cy="76" r="1.89" opacity="1"/>
+<circle class="cloud cloud--m1" cx="1012" cy="76" r="1.86" opacity="0.988"/>
+<circle class="cloud cloud--m1" cx="1020" cy="76" r="1.77" opacity="0.839"/>
+<circle class="cloud cloud--m1" cx="1028" cy="76" r="1.6" opacity="0.504"/>
+<circle class="cloud cloud--m1" cx="1036" cy="76" r="1.58" opacity="0.471"/>
+<circle class="cloud cloud--m1" cx="1044" cy="76" r="1.62" opacity="0.543"/>
+<circle class="cloud cloud--m1" cx="1052" cy="76" r="1.54" opacity="0.419"/>
+<circle class="cloud cloud--m1" cx="1060" cy="76" r="1.54" opacity="0.415"/>
+<circle class="cloud cloud--m1" cx="1068" cy="76" r="1.73" opacity="0.75"/>
+<circle class="cloud cloud--m1" cx="1076" cy="76" r="1.84" opacity="0.927"/>
+<circle class="cloud" cx="1084" cy="76" r="1.83" opacity="0.854"/>
+<circle class="cloud cloud--m1" cx="996" cy="84" r="1.8" opacity="0.838"/>
+<circle class="cloud cloud--m1" cx="1004" cy="84" r="1.71" opacity="0.707"/>
+<circle class="cloud cloud--m1" cx="1012" cy="84" r="1.59" opacity="0.497"/>
+<circle class="cloud cloud--m1" cx="1020" cy="84" r="1.52" opacity="0.367"/>
+<circle class="cloud cloud--m1" cx="1028" cy="84" r="1.48" opacity="0.252"/>
+<circle class="cloud cloud--m1" cx="1036" cy="84" r="1.47" opacity="0.247"/>
+<circle class="cloud cloud--m1" cx="1044" cy="84" r="1.46" opacity="0.24"/>
+<circle class="cloud cloud--m1" cx="1052" cy="84" r="1.45" opacity="0.228"/>
+<circle class="cloud cloud--m1" cx="1060" cy="84" r="1.43" opacity="0.212"/>
+<circle class="cloud cloud--m1" cx="1068" cy="84" r="1.56" opacity="0.409"/>
+<circle class="cloud" cx="1076" cy="84" r="1.52" opacity="0.36"/>
+<circle class="cloud" cx="1084" cy="84" r="1.67" opacity="0.583"/>
+<circle class="cloud" cx="1092" cy="84" r="1.84" opacity="0.873"/>
+<circle class="cloud cloud--m1" cx="988" cy="92" r="1.9" opacity="1"/>
+<circle class="cloud cloud--m1" cx="996" cy="92" r="1.76" opacity="0.818"/>
+<circle class="cloud cloud--m1" cx="1004" cy="92" r="1.55" opacity="0.394"/>
+<circle class="cloud cloud--m1" cx="1012" cy="92" r="1.4" opacity="0.196"/>
+<circle class="cloud cloud--m1" cx="1020" cy="92" r="1.42" opacity="0.206"/>
+<circle class="cloud cloud--m1" cx="1028" cy="92" r="1.43" opacity="0.216"/>
+<circle class="cloud cloud--m1" cx="1036" cy="92" r="1.43" opacity="0.218"/>
+<circle class="cloud cloud--m1" cx="1044" cy="92" r="1.45" opacity="0.231"/>
+<circle class="cloud cloud--m1" cx="1052" cy="92" r="1.43" opacity="0.214"/>
+<circle class="cloud cloud--m1" cx="1060" cy="92" r="1.48" opacity="0.253"/>
+<circle class="cloud" cx="1068" cy="92" r="1.38" opacity="0.166"/>
+<circle class="cloud" cx="1076" cy="92" r="1.42" opacity="0.193"/>
+<circle class="cloud" cx="1084" cy="92" r="1.46" opacity="0.272"/>
+<circle class="cloud" cx="1092" cy="92" r="1.71" opacity="0.645"/>
+<circle class="cloud" cx="1100" cy="92" r="1.75" opacity="0.68"/>
+<circle class="cloud cloud--m1" cx="980" cy="100" r="1.89" opacity="1"/>
+<circle class="cloud cloud--m1" cx="988" cy="100" r="1.75" opacity="0.787"/>
+<circle class="cloud cloud--m1" cx="996" cy="100" r="1.48" opacity="0.313"/>
+<circle class="cloud cloud--m1" cx="1004" cy="100" r="1.41" opacity="0.199"/>
+<circle class="cloud cloud--m1" cx="1012" cy="100" r="1.45" opacity="0.233"/>
+<circle class="cloud cloud--m1" cx="1020" cy="100" r="1.42" opacity="0.205"/>
+<circle class="cloud cloud--m1" cx="1028" cy="100" r="1.41" opacity="0.203"/>
+<circle class="cloud cloud--m1" cx="1036" cy="100" r="1.43" opacity="0.218"/>
+<circle class="cloud cloud--m1" cx="1044" cy="100" r="1.44" opacity="0.224"/>
+<circle class="cloud cloud--m1" cx="1052" cy="100" r="1.43" opacity="0.217"/>
+<circle class="cloud" cx="1060" cy="100" r="1.38" opacity="0.168"/>
+<circle class="cloud" cx="1068" cy="100" r="1.38" opacity="0.168"/>
+<circle class="cloud" cx="1076" cy="100" r="1.42" opacity="0.195"/>
+<circle class="cloud" cx="1084" cy="100" r="1.41" opacity="0.185"/>
+<circle class="cloud" cx="1092" cy="100" r="1.46" opacity="0.28"/>
+<circle class="cloud" cx="1100" cy="100" r="1.69" opacity="0.62"/>
+<circle class="cloud" cx="1108" cy="100" r="1.81" opacity="0.8"/>
+<circle class="cloud cloud--m1" cx="972" cy="108" r="1.87" opacity="1"/>
+<circle class="cloud cloud--m1" cx="980" cy="108" r="1.74" opacity="0.773"/>
+<circle class="cloud cloud--m1" cx="988" cy="108" r="1.51" opacity="0.349"/>
+<circle class="cloud cloud--m1" cx="996" cy="108" r="1.47" opacity="0.246"/>
+<circle class="cloud cloud--m1" cx="1004" cy="108" r="1.48" opacity="0.252"/>
+<circle class="cloud cloud--m1" cx="1012" cy="108" r="1.43" opacity="0.218"/>
+<circle class="cloud cloud--m1" cx="1020" cy="108" r="1.48" opacity="0.258"/>
+<circle class="cloud cloud--m1" cx="1028" cy="108" r="1.45" opacity="0.231"/>
+<circle class="cloud cloud--m1" cx="1036" cy="108" r="1.48" opacity="0.254"/>
+<circle class="cloud cloud--m1" cx="1044" cy="108" r="1.47" opacity="0.243"/>
+<circle class="cloud" cx="1052" cy="108" r="1.42" opacity="0.192"/>
+<circle class="cloud" cx="1060" cy="108" r="1.39" opacity="0.175"/>
+<circle class="cloud" cx="1068" cy="108" r="1.38" opacity="0.164"/>
+<circle class="cloud" cx="1076" cy="108" r="1.41" opacity="0.186"/>
+<circle class="cloud" cx="1084" cy="108" r="1.38" opacity="0.167"/>
+<circle class="cloud" cx="1092" cy="108" r="1.37" opacity="0.158"/>
+<circle class="cloud" cx="1100" cy="108" r="1.51" opacity="0.321"/>
+<circle class="cloud" cx="1108" cy="108" r="1.67" opacity="0.581"/>
+<circle class="cloud" cx="1116" cy="108" r="1.8" opacity="0.77"/>
+<circle class="cloud cloud--m1" cx="972" cy="116" r="1.83" opacity="0.923"/>
+<circle class="cloud cloud--m1" cx="980" cy="116" r="1.56" opacity="0.447"/>
+<circle class="cloud cloud--m1" cx="988" cy="116" r="1.48" opacity="0.253"/>
+<circle class="cloud cloud--m1" cx="996" cy="116" r="1.46" opacity="0.238"/>
+<circle class="cloud cloud--m1" cx="1004" cy="116" r="1.44" opacity="0.222"/>
+<circle class="cloud cloud--m1" cx="1012" cy="116" r="1.48" opacity="0.255"/>
+<circle class="cloud cloud--m1" cx="1020" cy="116" r="1.46" opacity="0.241"/>
+<circle class="cloud cloud--m1" cx="1028" cy="116" r="1.42" opacity="0.212"/>
+<circle class="cloud cloud--m1" cx="1036" cy="116" r="1.4" opacity="0.194"/>
+<circle class="cloud" cx="1044" cy="116" r="1.38" opacity="0.164"/>
+<circle class="cloud" cx="1052" cy="116" r="1.39" opacity="0.174"/>
+<circle class="cloud" cx="1060" cy="116" r="1.36" opacity="0.155"/>
+<circle class="cloud" cx="1068" cy="116" r="1.4" opacity="0.177"/>
+<circle class="cloud" cx="1076" cy="116" r="1.39" opacity="0.172"/>
+<circle class="cloud" cx="1084" cy="116" r="1.4" opacity="0.182"/>
+<circle class="cloud" cx="1092" cy="116" r="1.43" opacity="0.197"/>
+<circle class="cloud" cx="1100" cy="116" r="1.39" opacity="0.175"/>
+<circle class="cloud" cx="1108" cy="116" r="1.49" opacity="0.328"/>
+<circle class="cloud" cx="1116" cy="116" r="1.82" opacity="0.824"/>
+<circle class="cloud cloud--m1" cx="1132" cy="116" r="1.81" opacity="0.865"/>
+<circle class="cloud cloud--m1" cx="1140" cy="116" r="1.84" opacity="0.927"/>
+<circle class="cloud cloud--m1" cx="1148" cy="116" r="1.86" opacity="0.991"/>
+<circle class="cloud cloud--m1" cx="1156" cy="116" r="1.9" opacity="1"/>
+<circle class="cloud cloud--m1" cx="1164" cy="116" r="1.88" opacity="1"/>
+<circle class="cloud cloud--m1" cx="964" cy="124" r="1.85" opacity="0.973"/>
+<circle class="cloud cloud--m1" cx="972" cy="124" r="1.75" opacity="0.798"/>
+<circle class="cloud cloud--m1" cx="980" cy="124" r="1.51" opacity="0.353"/>
+<circle class="cloud cloud--m1" cx="988" cy="124" r="1.47" opacity="0.248"/>
+<circle class="cloud cloud--m1" cx="996" cy="124" r="1.42" opacity="0.205"/>
+<circle class="cloud cloud--m1" cx="1004" cy="124" r="1.42" opacity="0.206"/>
+<circle class="cloud cloud--m1" cx="1012" cy="124" r="1.43" opacity="0.218"/>
+<circle class="cloud cloud--m1" cx="1020" cy="124" r="1.48" opacity="0.258"/>
+<circle class="cloud cloud--m1" cx="1028" cy="124" r="1.43" opacity="0.217"/>
+<circle class="cloud" cx="1036" cy="124" r="1.39" opacity="0.175"/>
+<circle class="cloud" cx="1044" cy="124" r="1.4" opacity="0.179"/>
+<circle class="cloud" cx="1052" cy="124" r="1.42" opacity="0.19"/>
+<circle class="cloud" cx="1060" cy="124" r="1.42" opacity="0.191"/>
+<circle class="cloud" cx="1068" cy="124" r="1.37" opacity="0.16"/>
+<circle class="cloud" cx="1076" cy="124" r="1.39" opacity="0.172"/>
+<circle class="cloud" cx="1084" cy="124" r="1.41" opacity="0.184"/>
+<circle class="cloud" cx="1092" cy="124" r="1.41" opacity="0.184"/>
+<circle class="cloud" cx="1100" cy="124" r="1.39" opacity="0.175"/>
+<circle class="cloud" cx="1108" cy="124" r="1.48" opacity="0.294"/>
+<circle class="cloud cloud--m1" cx="1116" cy="124" r="1.75" opacity="0.796"/>
+<circle class="cloud cloud--m1" cx="1124" cy="124" r="1.89" opacity="1"/>
+<circle class="cloud cloud--m1" cx="1132" cy="124" r="1.77" opacity="0.828"/>
+<circle class="cloud cloud--m1" cx="1140" cy="124" r="1.62" opacity="0.542"/>
+<circle class="cloud cloud--m1" cx="1148" cy="124" r="1.55" opacity="0.434"/>
+<circle class="cloud cloud--m1" cx="1156" cy="124" r="1.54" opacity="0.409"/>
+<circle class="cloud cloud--m1" cx="1164" cy="124" r="1.73" opacity="0.747"/>
+<circle class="cloud cloud--m1" cx="1172" cy="124" r="1.85" opacity="0.976"/>
+<circle class="cloud" cx="1180" cy="124" r="1.76" opacity="0.692"/>
+<circle class="cloud cloud--m1" cx="964" cy="132" r="1.82" opacity="0.878"/>
+<circle class="cloud cloud--m1" cx="972" cy="132" r="1.55" opacity="0.438"/>
+<circle class="cloud cloud--m1" cx="980" cy="132" r="1.42" opacity="0.209"/>
+<circle class="cloud cloud--m1" cx="988" cy="132" r="1.48" opacity="0.252"/>
+<circle class="cloud cloud--m1" cx="996" cy="132" r="1.48" opacity="0.256"/>
+<circle class="cloud cloud--m1" cx="1004" cy="132" r="1.47" opacity="0.249"/>
+<circle class="cloud cloud--m1" cx="1012" cy="132" r="1.48" opacity="0.257"/>
+<circle class="cloud cloud--m1" cx="1020" cy="132" r="1.45" opacity="0.232"/>
+<circle class="cloud" cx="1028" cy="132" r="1.39" opacity="0.174"/>
+<circle class="cloud" cx="1036" cy="132" r="1.44" opacity="0.206"/>
+<circle class="cloud" cx="1044" cy="132" r="1.42" opacity="0.191"/>
+<circle class="cloud" cx="1052" cy="132" r="1.44" opacity="0.203"/>
+<circle class="cloud" cx="1060" cy="132" r="1.38" opacity="0.167"/>
+<circle class="cloud" cx="1068" cy="132" r="1.39" opacity="0.171"/>
+<circle class="cloud" cx="1076" cy="132" r="1.38" opacity="0.167"/>
+<circle class="cloud" cx="1084" cy="132" r="1.36" opacity="0.154"/>
+<circle class="cloud" cx="1092" cy="132" r="1.43" opacity="0.201"/>
+<circle class="cloud cloud--m1" cx="1100" cy="132" r="1.48" opacity="0.255"/>
+<circle class="cloud cloud--m1" cx="1108" cy="132" r="1.46" opacity="0.239"/>
+<circle class="cloud cloud--m1" cx="1116" cy="132" r="1.53" opacity="0.376"/>
+<circle class="cloud cloud--m1" cx="1124" cy="132" r="1.54" opacity="0.42"/>
+<circle class="cloud cloud--m1" cx="1132" cy="132" r="1.5" opacity="0.34"/>
+<circle class="cloud cloud--m1" cx="1140" cy="132" r="1.47" opacity="0.25"/>
+<circle class="cloud cloud--m1" cx="1148" cy="132" r="1.44" opacity="0.224"/>
+<circle class="cloud cloud--m1" cx="1156" cy="132" r="1.48" opacity="0.256"/>
+<circle class="cloud cloud--m1" cx="1164" cy="132" r="1.55" opacity="0.397"/>
+<circle class="cloud" cx="1172" cy="132" r="1.55" opacity="0.397"/>
+<circle class="cloud" cx="1180" cy="132" r="1.72" opacity="0.673"/>
+<circle class="cloud" cx="1188" cy="132" r="1.79" opacity="0.756"/>
+<circle class="cloud" cx="1196" cy="132" r="1.84" opacity="0.858"/>
+<circle class="cloud cloud--m1" cx="964" cy="140" r="1.84" opacity="0.95"/>
+<circle class="cloud cloud--m1" cx="972" cy="140" r="1.61" opacity="0.514"/>
+<circle class="cloud cloud--m1" cx="980" cy="140" r="1.42" opacity="0.209"/>
+<circle class="cloud cloud--m1" cx="988" cy="140" r="1.46" opacity="0.242"/>
+<circle class="cloud cloud--m1" cx="996" cy="140" r="1.45" opacity="0.231"/>
+<circle class="cloud cloud--m1" cx="1004" cy="140" r="1.47" opacity="0.249"/>
+<circle class="cloud cloud--m1" cx="1012" cy="140" r="1.47" opacity="0.244"/>
+<circle class="cloud" cx="1020" cy="140" r="1.44" opacity="0.206"/>
+<circle class="cloud" cx="1028" cy="140" r="1.36" opacity="0.157"/>
+<circle class="cloud" cx="1036" cy="140" r="1.44" opacity="0.205"/>
+<circle class="cloud" cx="1044" cy="140" r="1.4" opacity="0.18"/>
+<circle class="cloud" cx="1052" cy="140" r="1.39" opacity="0.176"/>
+<circle class="cloud" cx="1060" cy="140" r="1.39" opacity="0.176"/>
+<circle class="cloud" cx="1068" cy="140" r="1.36" opacity="0.156"/>
+<circle class="cloud" cx="1076" cy="140" r="1.44" opacity="0.206"/>
+<circle class="cloud" cx="1084" cy="140" r="1.39" opacity="0.172"/>
+<circle class="cloud" cx="1092" cy="140" r="1.43" opacity="0.201"/>
+<circle class="cloud cloud--m1" cx="1100" cy="140" r="1.43" opacity="0.214"/>
+<circle class="cloud cloud--m1" cx="1108" cy="140" r="1.43" opacity="0.215"/>
+<circle class="cloud cloud--m1" cx="1116" cy="140" r="1.4" opacity="0.193"/>
+<circle class="cloud cloud--m1" cx="1124" cy="140" r="1.41" opacity="0.203"/>
+<circle class="cloud cloud--m1" cx="1132" cy="140" r="1.44" opacity="0.221"/>
+<circle class="cloud cloud--m1" cx="1140" cy="140" r="1.46" opacity="0.238"/>
+<circle class="cloud cloud--m1" cx="1148" cy="140" r="1.46" opacity="0.24"/>
+<circle class="cloud cloud--m1" cx="1156" cy="140" r="1.46" opacity="0.238"/>
+<circle class="cloud" cx="1164" cy="140" r="1.37" opacity="0.163"/>
+<circle class="cloud" cx="1172" cy="140" r="1.37" opacity="0.162"/>
+<circle class="cloud" cx="1180" cy="140" r="1.45" opacity="0.264"/>
+<circle class="cloud" cx="1188" cy="140" r="1.57" opacity="0.428"/>
+<circle class="cloud" cx="1196" cy="140" r="1.75" opacity="0.675"/>
+<circle class="cloud cloud--m1" cx="932" cy="148" r="1.83" opacity="0.916"/>
+<circle class="cloud cloud--m1" cx="940" cy="148" r="1.89" opacity="1"/>
+<circle class="cloud cloud--m1" cx="948" cy="148" r="1.82" opacity="0.89"/>
+<circle class="cloud cloud--m1" cx="956" cy="148" r="1.83" opacity="0.915"/>
+<circle class="cloud cloud--m1" cx="964" cy="148" r="1.69" opacity="0.661"/>
+<circle class="cloud cloud--m1" cx="972" cy="148" r="1.51" opacity="0.35"/>
+<circle class="cloud cloud--m1" cx="980" cy="148" r="1.41" opacity="0.197"/>
+<circle class="cloud cloud--m1" cx="988" cy="148" r="1.43" opacity="0.218"/>
+<circle class="cloud cloud--m1" cx="996" cy="148" r="1.43" opacity="0.212"/>
+<circle class="cloud cloud--m1" cx="1004" cy="148" r="1.46" opacity="0.24"/>
+<circle class="cloud" cx="1012" cy="148" r="1.44" opacity="0.206"/>
+<circle class="cloud" cx="1020" cy="148" r="1.36" opacity="0.154"/>
+<circle class="cloud" cx="1028" cy="148" r="1.42" opacity="0.191"/>
+<circle class="cloud" cx="1036" cy="148" r="1.41" opacity="0.188"/>
+<circle class="cloud" cx="1044" cy="148" r="1.38" opacity="0.167"/>
+<circle class="cloud" cx="1052" cy="148" r="1.37" opacity="0.16"/>
+<circle class="cloud" cx="1060" cy="148" r="1.41" opacity="0.185"/>
+<circle class="cloud" cx="1068" cy="148" r="1.37" opacity="0.158"/>
+<circle class="cloud" cx="1076" cy="148" r="1.38" opacity="0.166"/>
+<circle class="cloud" cx="1084" cy="148" r="1.41" opacity="0.188"/>
+<circle class="cloud cloud--m1" cx="1092" cy="148" r="1.47" opacity="0.244"/>
+<circle class="cloud cloud--m1" cx="1100" cy="148" r="1.41" opacity="0.202"/>
+<circle class="cloud cloud--m1" cx="1108" cy="148" r="1.44" opacity="0.222"/>
+<circle class="cloud cloud--m1" cx="1116" cy="148" r="1.41" opacity="0.201"/>
+<circle class="cloud cloud--m1" cx="1124" cy="148" r="1.43" opacity="0.216"/>
+<circle class="cloud cloud--m1" cx="1132" cy="148" r="1.42" opacity="0.206"/>
+<circle class="cloud cloud--m1" cx="1140" cy="148" r="1.48" opacity="0.258"/>
+<circle class="cloud cloud--m1" cx="1148" cy="148" r="1.44" opacity="0.223"/>
+<circle class="cloud" cx="1156" cy="148" r="1.44" opacity="0.203"/>
+<circle class="cloud" cx="1164" cy="148" r="1.41" opacity="0.185"/>
+<circle class="cloud" cx="1172" cy="148" r="1.38" opacity="0.165"/>
+<circle class="cloud" cx="1180" cy="148" r="1.39" opacity="0.174"/>
+<circle class="cloud" cx="1188" cy="148" r="1.43" opacity="0.248"/>
+<circle class="cloud" cx="1196" cy="148" r="1.69" opacity="0.613"/>
+<circle class="cloud" cx="1204" cy="148" r="1.84" opacity="0.86"/>
+<circle class="cloud cloud--m1" cx="916" cy="156" r="1.84" opacity="0.939"/>
+<circle class="cloud cloud--m1" cx="924" cy="156" r="1.88" opacity="1"/>
+<circle class="cloud cloud--m1" cx="932" cy="156" r="1.69" opacity="0.662"/>
+<circle class="cloud cloud--m1" cx="940" cy="156" r="1.55" opacity="0.432"/>
+<circle class="cloud cloud--m1" cx="948" cy="156" r="1.61" opacity="0.523"/>
+<circle class="cloud cloud--m1" cx="956" cy="156" r="1.62" opacity="0.536"/>
+<circle class="cloud cloud--m1" cx="964" cy="156" r="1.48" opacity="0.322"/>
+<circle class="cloud cloud--m1" cx="972" cy="156" r="1.42" opacity="0.206"/>
+<circle class="cloud cloud--m1" cx="980" cy="156" r="1.46" opacity="0.238"/>
+<circle class="cloud cloud--m1" cx="988" cy="156" r="1.4" opacity="0.195"/>
+<circle class="cloud cloud--m1" cx="996" cy="156" r="1.48" opacity="0.253"/>
+<circle class="cloud" cx="1004" cy="156" r="1.44" opacity="0.205"/>
+<circle class="cloud" cx="1012" cy="156" r="1.39" opacity="0.171"/>
+<circle class="cloud" cx="1020" cy="156" r="1.4" opacity="0.179"/>
+<circle class="cloud" cx="1028" cy="156" r="1.42" opacity="0.191"/>
+<circle class="cloud" cx="1036" cy="156" r="1.41" opacity="0.186"/>
+<circle class="cloud" cx="1044" cy="156" r="1.42" opacity="0.194"/>
+<circle class="cloud" cx="1052" cy="156" r="1.41" opacity="0.189"/>
+<circle class="cloud" cx="1060" cy="156" r="1.38" opacity="0.168"/>
+<circle class="cloud" cx="1068" cy="156" r="1.43" opacity="0.2"/>
+<circle class="cloud" cx="1076" cy="156" r="1.43" opacity="0.201"/>
+<circle class="cloud" cx="1084" cy="156" r="1.4" opacity="0.18"/>
+<circle class="cloud cloud--m1" cx="1092" cy="156" r="1.45" opacity="0.228"/>
+<circle class="cloud cloud--m1" cx="1100" cy="156" r="1.48" opacity="0.257"/>
+<circle class="cloud cloud--m1" cx="1108" cy="156" r="1.42" opacity="0.208"/>
+<circle class="cloud cloud--m1" cx="1116" cy="156" r="1.48" opacity="0.252"/>
+<circle class="cloud cloud--m1" cx="1124" cy="156" r="1.46" opacity="0.235"/>
+<circle class="cloud cloud--m1" cx="1132" cy="156" r="1.45" opacity="0.228"/>
+<circle class="cloud cloud--m1" cx="1140" cy="156" r="1.47" opacity="0.246"/>
+<circle class="cloud" cx="1148" cy="156" r="1.41" opacity="0.185"/>
+<circle class="cloud" cx="1156" cy="156" r="1.42" opacity="0.195"/>
+<circle class="cloud" cx="1164" cy="156" r="1.43" opacity="0.197"/>
+<circle class="cloud" cx="1172" cy="156" r="1.43" opacity="0.201"/>
+<circle class="cloud" cx="1180" cy="156" r="1.41" opacity="0.184"/>
+<circle class="cloud" cx="1188" cy="156" r="1.4" opacity="0.183"/>
+<circle class="cloud" cx="1196" cy="156" r="1.56" opacity="0.417"/>
+<circle class="cloud" cx="1204" cy="156" r="1.78" opacity="0.726"/>
+<circle class="cloud cloud--m1" cx="908" cy="164" r="1.87" opacity="1"/>
+<circle class="cloud cloud--m1" cx="916" cy="164" r="1.69" opacity="0.659"/>
+<circle class="cloud cloud--m1" cx="924" cy="164" r="1.54" opacity="0.416"/>
+<circle class="cloud cloud--m1" cx="932" cy="164" r="1.47" opacity="0.307"/>
+<circle class="cloud cloud--m1" cx="940" cy="164" r="1.42" opacity="0.205"/>
+<circle class="cloud cloud--m1" cx="948" cy="164" r="1.46" opacity="0.241"/>
+<circle class="cloud cloud--m1" cx="956" cy="164" r="1.41" opacity="0.203"/>
+<circle class="cloud cloud--m1" cx="964" cy="164" r="1.43" opacity="0.217"/>
+<circle class="cloud cloud--m1" cx="972" cy="164" r="1.41" opacity="0.201"/>
+<circle class="cloud cloud--m1" cx="980" cy="164" r="1.4" opacity="0.194"/>
+<circle class="cloud cloud--m1" cx="988" cy="164" r="1.42" opacity="0.208"/>
+<circle class="cloud" cx="996" cy="164" r="1.39" opacity="0.171"/>
+<circle class="cloud" cx="1004" cy="164" r="1.43" opacity="0.197"/>
+<circle class="cloud" cx="1012" cy="164" r="1.43" opacity="0.197"/>
+<circle class="cloud" cx="1020" cy="164" r="1.42" opacity="0.193"/>
+<circle class="cloud" cx="1028" cy="164" r="1.37" opacity="0.163"/>
+<circle class="cloud" cx="1036" cy="164" r="1.37" opacity="0.161"/>
+<circle class="cloud" cx="1044" cy="164" r="1.42" opacity="0.19"/>
+<circle class="cloud" cx="1052" cy="164" r="1.41" opacity="0.183"/>
+<circle class="cloud" cx="1060" cy="164" r="1.4" opacity="0.178"/>
+<circle class="cloud" cx="1068" cy="164" r="1.41" opacity="0.186"/>
+<circle class="cloud" cx="1076" cy="164" r="1.39" opacity="0.171"/>
+<circle class="cloud cloud--m1" cx="1084" cy="164" r="1.47" opacity="0.248"/>
+<circle class="cloud cloud--m1" cx="1092" cy="164" r="1.42" opacity="0.208"/>
+<circle class="cloud cloud--m1" cx="1100" cy="164" r="1.48" opacity="0.252"/>
+<circle class="cloud cloud--m1" cx="1108" cy="164" r="1.46" opacity="0.242"/>
+<circle class="cloud cloud--m1" cx="1116" cy="164" r="1.48" opacity="0.252"/>
+<circle class="cloud cloud--m1" cx="1124" cy="164" r="1.43" opacity="0.218"/>
+<circle class="cloud cloud--m1" cx="1132" cy="164" r="1.46" opacity="0.24"/>
+<circle class="cloud" cx="1140" cy="164" r="1.43" opacity="0.2"/>
+<circle class="cloud" cx="1148" cy="164" r="1.38" opacity="0.167"/>
+<circle class="cloud" cx="1156" cy="164" r="1.42" opacity="0.191"/>
+<circle class="cloud" cx="1164" cy="164" r="1.4" opacity="0.178"/>
+<circle class="cloud" cx="1172" cy="164" r="1.43" opacity="0.201"/>
+<circle class="cloud" cx="1180" cy="164" r="1.36" opacity="0.156"/>
+<circle class="cloud" cx="1188" cy="164" r="1.41" opacity="0.186"/>
+<circle class="cloud" cx="1196" cy="164" r="1.44" opacity="0.257"/>
+<circle class="cloud" cx="1204" cy="164" r="1.64" opacity="0.532"/>
+<circle class="cloud" cx="1212" cy="164" r="1.77" opacity="0.725"/>
+<circle class="cloud cloud--m1" cx="900" cy="172" r="1.81" opacity="0.87"/>
+<circle class="cloud cloud--m1" cx="908" cy="172" r="1.76" opacity="0.82"/>
+<circle class="cloud cloud--m1" cx="916" cy="172" r="1.48" opacity="0.316"/>
+<circle class="cloud cloud--m1" cx="924" cy="172" r="1.48" opacity="0.256"/>
+<circle class="cloud cloud--m1" cx="932" cy="172" r="1.43" opacity="0.219"/>
+<circle class="cloud cloud--m1" cx="940" cy="172" r="1.44" opacity="0.227"/>
+<circle class="cloud cloud--m1" cx="948" cy="172" r="1.45" opacity="0.231"/>
+<circle class="cloud" cx="956" cy="172" r="1.38" opacity="0.17"/>
+<circle class="cloud cloud--m1" cx="964" cy="172" r="1.45" opacity="0.231"/>
+<circle class="cloud cloud--m1" cx="972" cy="172" r="1.44" opacity="0.224"/>
+<circle class="cloud cloud--m1" cx="980" cy="172" r="1.45" opacity="0.231"/>
+<circle class="cloud" cx="988" cy="172" r="1.39" opacity="0.176"/>
+<circle class="cloud" cx="996" cy="172" r="1.36" opacity="0.157"/>
+<circle class="cloud" cx="1004" cy="172" r="1.38" opacity="0.166"/>
+<circle class="cloud" cx="1012" cy="172" r="1.37" opacity="0.163"/>
+<circle class="cloud" cx="1020" cy="172" r="1.43" opacity="0.196"/>
+<circle class="cloud" cx="1028" cy="172" r="1.44" opacity="0.206"/>
+<circle class="cloud" cx="1036" cy="172" r="1.42" opacity="0.194"/>
+<circle class="cloud" cx="1044" cy="172" r="1.39" opacity="0.171"/>
+<circle class="cloud" cx="1052" cy="172" r="1.41" opacity="0.185"/>
+<circle class="cloud" cx="1060" cy="172" r="1.4" opacity="0.181"/>
+<circle class="cloud" cx="1068" cy="172" r="1.37" opacity="0.164"/>
+<circle class="cloud" cx="1076" cy="172" r="1.44" opacity="0.206"/>
+<circle class="cloud cloud--m1" cx="1084" cy="172" r="1.48" opacity="0.252"/>
+<circle class="cloud cloud--m1" cx="1092" cy="172" r="1.47" opacity="0.25"/>
+<circle class="cloud cloud--m1" cx="1100" cy="172" r="1.41" opacity="0.2"/>
+<circle class="cloud cloud--m1" cx="1108" cy="172" r="1.43" opacity="0.217"/>
+<circle class="cloud cloud--m1" cx="1116" cy="172" r="1.45" opacity="0.233"/>
+<circle class="cloud cloud--m1" cx="1124" cy="172" r="1.42" opacity="0.208"/>
+<circle class="cloud" cx="1132" cy="172" r="1.37" opacity="0.16"/>
+<circle class="cloud" cx="1140" cy="172" r="1.39" opacity="0.173"/>
+<circle class="cloud" cx="1148" cy="172" r="1.38" opacity="0.165"/>
+<circle class="cloud" cx="1156" cy="172" r="1.43" opacity="0.199"/>
+<circle class="cloud" cx="1164" cy="172" r="1.37" opacity="0.158"/>
+<circle class="cloud" cx="1172" cy="172" r="1.42" opacity="0.192"/>
+<circle class="cloud" cx="1180" cy="172" r="1.38" opacity="0.165"/>
+<circle class="cloud" cx="1188" cy="172" r="1.39" opacity="0.171"/>
+<circle class="cloud" cx="1196" cy="172" r="1.44" opacity="0.204"/>
+<circle class="cloud" cx="1204" cy="172" r="1.56" opacity="0.409"/>
+<circle class="cloud" cx="1212" cy="172" r="1.83" opacity="0.851"/>
+<circle class="cloud cloud--m1" cx="900" cy="180" r="1.81" opacity="0.866"/>
+<circle class="cloud cloud--m1" cx="908" cy="180" r="1.61" opacity="0.526"/>
+<circle class="cloud cloud--m1" cx="916" cy="180" r="1.43" opacity="0.217"/>
+<circle class="cloud cloud--m1" cx="924" cy="180" r="1.4" opacity="0.192"/>
+<circle class="cloud cloud--m1" cx="932" cy="180" r="1.42" opacity="0.209"/>
+<circle class="cloud cloud--m1" cx="940" cy="180" r="1.44" opacity="0.225"/>
+<circle class="cloud" cx="948" cy="180" r="1.36" opacity="0.155"/>
+<circle class="cloud" cx="956" cy="180" r="1.4" opacity="0.179"/>
+<circle class="cloud" cx="964" cy="180" r="1.38" opacity="0.165"/>
+<circle class="cloud cloud--m1" cx="972" cy="180" r="1.46" opacity="0.239"/>
+<circle class="cloud" cx="980" cy="180" r="1.36" opacity="0.155"/>
+<circle class="cloud" cx="988" cy="180" r="1.36" opacity="0.153"/>
+<circle class="cloud" cx="996" cy="180" r="1.43" opacity="0.202"/>
+<circle class="cloud" cx="1004" cy="180" r="1.36" opacity="0.156"/>
+<circle class="cloud" cx="1012" cy="180" r="1.4" opacity="0.183"/>
+<circle class="cloud" cx="1020" cy="180" r="1.37" opacity="0.158"/>
+<circle class="cloud" cx="1028" cy="180" r="1.4" opacity="0.178"/>
+<circle class="cloud" cx="1036" cy="180" r="1.38" opacity="0.167"/>
+<circle class="cloud" cx="1044" cy="180" r="1.4" opacity="0.179"/>
+<circle class="cloud" cx="1052" cy="180" r="1.38" opacity="0.167"/>
+<circle class="cloud" cx="1060" cy="180" r="1.41" opacity="0.186"/>
+<circle class="cloud" cx="1068" cy="180" r="1.42" opacity="0.193"/>
+<circle class="cloud" cx="1076" cy="180" r="1.39" opacity="0.172"/>
+<circle class="cloud cloud--m1" cx="1084" cy="180" r="1.43" opacity="0.217"/>
+<circle class="cloud cloud--m1" cx="1092" cy="180" r="1.46" opacity="0.238"/>
+<circle class="cloud cloud--m1" cx="1100" cy="180" r="1.45" opacity="0.231"/>
+<circle class="cloud cloud--m1" cx="1108" cy="180" r="1.4" opacity="0.193"/>
+<circle class="cloud cloud--m1" cx="1116" cy="180" r="1.47" opacity="0.246"/>
+<circle class="cloud" cx="1124" cy="180" r="1.4" opacity="0.181"/>
+<circle class="cloud" cx="1132" cy="180" r="1.39" opacity="0.175"/>
+<circle class="cloud" cx="1140" cy="180" r="1.37" opacity="0.163"/>
+<circle class="cloud" cx="1148" cy="180" r="1.44" opacity="0.204"/>
+<circle class="cloud" cx="1156" cy="180" r="1.42" opacity="0.192"/>
+<circle class="cloud" cx="1164" cy="180" r="1.36" opacity="0.155"/>
+<circle class="cloud" cx="1172" cy="180" r="1.38" opacity="0.168"/>
+<circle class="cloud" cx="1180" cy="180" r="1.39" opacity="0.177"/>
+<circle class="cloud" cx="1188" cy="180" r="1.43" opacity="0.2"/>
+<circle class="cloud" cx="1196" cy="180" r="1.38" opacity="0.168"/>
+<circle class="cloud" cx="1204" cy="180" r="1.5" opacity="0.344"/>
+<circle class="cloud" cx="1212" cy="180" r="1.83" opacity="0.838"/>
+<circle class="cloud cloud--m1" cx="892" cy="188" r="1.9" opacity="1"/>
+<circle class="cloud cloud--m1" cx="900" cy="188" r="1.79" opacity="0.88"/>
+<circle class="cloud cloud--m1" cx="908" cy="188" r="1.53" opacity="0.373"/>
+<circle class="cloud cloud--m1" cx="916" cy="188" r="1.43" opacity="0.215"/>
+<circle class="cloud cloud--m1" cx="924" cy="188" r="1.47" opacity="0.246"/>
+<circle class="cloud cloud--m1" cx="932" cy="188" r="1.47" opacity="0.247"/>
+<circle class="cloud" cx="940" cy="188" r="1.4" opacity="0.183"/>
+<circle class="cloud" cx="948" cy="188" r="1.36" opacity="0.155"/>
+<circle class="cloud" cx="956" cy="188" r="1.42" opacity="0.195"/>
+<circle class="cloud" cx="964" cy="188" r="1.41" opacity="0.187"/>
+<circle class="cloud" cx="972" cy="188" r="1.41" opacity="0.186"/>
+<circle class="cloud" cx="980" cy="188" r="1.43" opacity="0.197"/>
+<circle class="cloud" cx="988" cy="188" r="1.39" opacity="0.171"/>
+<circle class="cloud" cx="996" cy="188" r="1.39" opacity="0.176"/>
+<circle class="cloud" cx="1004" cy="188" r="1.37" opacity="0.16"/>
+<circle class="cloud" cx="1012" cy="188" r="1.41" opacity="0.187"/>
+<circle class="cloud" cx="1020" cy="188" r="1.44" opacity="0.203"/>
+<circle class="cloud" cx="1028" cy="188" r="1.37" opacity="0.16"/>
+<circle class="cloud" cx="1036" cy="188" r="1.36" opacity="0.155"/>
+<circle class="cloud" cx="1044" cy="188" r="1.41" opacity="0.185"/>
+<circle class="cloud" cx="1052" cy="188" r="1.39" opacity="0.17"/>
+<circle class="cloud" cx="1060" cy="188" r="1.38" opacity="0.166"/>
+<circle class="cloud" cx="1068" cy="188" r="1.43" opacity="0.199"/>
+<circle class="cloud" cx="1076" cy="188" r="1.37" opacity="0.159"/>
+<circle class="cloud cloud--m1" cx="1084" cy="188" r="1.46" opacity="0.237"/>
+<circle class="cloud cloud--m1" cx="1092" cy="188" r="1.41" opacity="0.199"/>
+<circle class="cloud cloud--m1" cx="1100" cy="188" r="1.47" opacity="0.25"/>
+<circle class="cloud cloud--m1" cx="1108" cy="188" r="1.45" opacity="0.228"/>
+<circle class="cloud" cx="1116" cy="188" r="1.42" opacity="0.19"/>
+<circle class="cloud" cx="1124" cy="188" r="1.36" opacity="0.153"/>
+<circle class="cloud" cx="1132" cy="188" r="1.44" opacity="0.206"/>
+<circle class="cloud" cx="1140" cy="188" r="1.41" opacity="0.189"/>
+<circle class="cloud" cx="1148" cy="188" r="1.37" opacity="0.163"/>
+<circle class="cloud" cx="1156" cy="188" r="1.41" opacity="0.185"/>
+<circle class="cloud" cx="1164" cy="188" r="1.36" opacity="0.157"/>
+<circle class="cloud" cx="1172" cy="188" r="1.38" opacity="0.169"/>
+<circle class="cloud" cx="1180" cy="188" r="1.39" opacity="0.172"/>
+<circle class="cloud" cx="1188" cy="188" r="1.42" opacity="0.191"/>
+<circle class="cloud" cx="1196" cy="188" r="1.4" opacity="0.181"/>
+<circle class="cloud cloud--m1" cx="1204" cy="188" r="1.61" opacity="0.514"/>
+<circle class="cloud" cx="1212" cy="188" r="1.84" opacity="0.865"/>
+<circle class="cloud" cx="972" cy="196" r="1.37" opacity="0.16"/>
+<circle class="cloud" cx="980" cy="196" r="1.43" opacity="0.199"/>
+<circle class="cloud" cx="988" cy="196" r="1.43" opacity="0.202"/>
+<circle class="cloud" cx="996" cy="196" r="1.43" opacity="0.202"/>
+<circle class="cloud" cx="1004" cy="196" r="1.38" opacity="0.167"/>
+<circle class="cloud" cx="1012" cy="196" r="1.43" opacity="0.2"/>
+<circle class="cloud" cx="1020" cy="196" r="1.37" opacity="0.161"/>
+<circle class="cloud" cx="1028" cy="196" r="1.42" opacity="0.196"/>
+<circle class="cloud" cx="1036" cy="196" r="1.42" opacity="0.193"/>
+<circle class="cloud" cx="1044" cy="196" r="1.36" opacity="0.157"/>
+<circle class="cloud" cx="1052" cy="196" r="1.36" opacity="0.156"/>
+<circle class="cloud" cx="1060" cy="196" r="1.37" opacity="0.164"/>
+<circle class="cloud" cx="1068" cy="196" r="1.37" opacity="0.163"/>
+<circle class="cloud" cx="1076" cy="196" r="1.4" opacity="0.181"/>
+<circle class="cloud cloud--m1" cx="1084" cy="196" r="1.42" opacity="0.205"/>
+<circle class="cloud cloud--m1" cx="1092" cy="196" r="1.45" opacity="0.228"/>
+<circle class="cloud cloud--m1" cx="1100" cy="196" r="1.44" opacity="0.222"/>
+<circle class="cloud" cx="1108" cy="196" r="1.41" opacity="0.188"/>
+<circle class="cloud" cx="1116" cy="196" r="1.41" opacity="0.187"/>
+<circle class="cloud" cx="1124" cy="196" r="1.41" opacity="0.186"/>
+<circle class="cloud" cx="1132" cy="196" r="1.41" opacity="0.185"/>
+<circle class="cloud" cx="1140" cy="196" r="1.42" opacity="0.193"/>
+<circle class="cloud" cx="1148" cy="196" r="1.44" opacity="0.204"/>
+<circle class="cloud" cx="1156" cy="196" r="1.42" opacity="0.19"/>
+<circle class="cloud" cx="1164" cy="196" r="1.38" opacity="0.165"/>
+<circle class="cloud" cx="1172" cy="196" r="1.44" opacity="0.206"/>
+<circle class="cloud cloud--m1" cx="1180" cy="196" r="1.4" opacity="0.193"/>
+<circle class="cloud cloud--m1" cx="1188" cy="196" r="1.42" opacity="0.211"/>
+<circle class="cloud cloud--m1" cx="1196" cy="196" r="1.41" opacity="0.197"/>
+<circle class="cloud cloud--m1" cx="1204" cy="196" r="1.48" opacity="0.321"/>
+<circle class="cloud cloud--m1" cx="1212" cy="196" r="1.78" opacity="0.856"/>
+<circle class="cloud" cx="1220" cy="196" r="1.84" opacity="0.86"/>
+<circle class="cloud" cx="1228" cy="196" r="1.84" opacity="0.876"/>
+<circle class="cloud" cx="996" cy="204" r="1.38" opacity="0.164"/>
+<circle class="cloud" cx="1004" cy="204" r="1.38" opacity="0.167"/>
+<circle class="cloud" cx="1012" cy="204" r="1.37" opacity="0.161"/>
+<circle class="cloud" cx="1020" cy="204" r="1.41" opacity="0.186"/>
+<circle class="cloud" cx="1028" cy="204" r="1.38" opacity="0.165"/>
+<circle class="cloud" cx="1036" cy="204" r="1.37" opacity="0.163"/>
+<circle class="cloud" cx="1044" cy="204" r="1.37" opacity="0.162"/>
+<circle class="cloud" cx="1052" cy="204" r="1.36" opacity="0.157"/>
+<circle class="cloud" cx="1060" cy="204" r="1.38" opacity="0.165"/>
+<circle class="cloud" cx="1068" cy="204" r="1.38" opacity="0.166"/>
+<circle class="cloud" cx="1076" cy="204" r="1.42" opacity="0.193"/>
+<circle class="cloud" cx="1084" cy="204" r="1.36" opacity="0.154"/>
+<circle class="cloud cloud--m1" cx="1092" cy="204" r="1.41" opacity="0.202"/>
+<circle class="cloud" cx="1100" cy="204" r="1.37" opacity="0.162"/>
+<circle class="cloud" cx="1108" cy="204" r="1.38" opacity="0.168"/>
+<circle class="cloud" cx="1116" cy="204" r="1.43" opacity="0.201"/>
+<circle class="cloud" cx="1124" cy="204" r="1.41" opacity="0.186"/>
+<circle class="cloud" cx="1132" cy="204" r="1.42" opacity="0.191"/>
+<circle class="cloud" cx="1140" cy="204" r="1.44" opacity="0.204"/>
+<circle class="cloud" cx="1148" cy="204" r="1.38" opacity="0.165"/>
+<circle class="cloud" cx="1156" cy="204" r="1.41" opacity="0.188"/>
+<circle class="cloud" cx="1164" cy="204" r="1.36" opacity="0.155"/>
+<circle class="cloud cloud--m1" cx="1172" cy="204" r="1.42" opacity="0.205"/>
+<circle class="cloud cloud--m1" cx="1180" cy="204" r="1.42" opacity="0.208"/>
+<circle class="cloud cloud--m1" cx="1188" cy="204" r="1.41" opacity="0.197"/>
+<circle class="cloud cloud--m1" cx="1196" cy="204" r="1.42" opacity="0.208"/>
+<circle class="cloud cloud--m1" cx="1204" cy="204" r="1.42" opacity="0.208"/>
+<circle class="cloud" cx="1212" cy="204" r="1.48" opacity="0.296"/>
+<circle class="cloud" cx="1220" cy="204" r="1.53" opacity="0.381"/>
+<circle class="cloud" cx="1228" cy="204" r="1.68" opacity="0.6"/>
+<circle class="cloud" cx="1236" cy="204" r="1.81" opacity="0.806"/>
+<circle class="cloud" cx="1012" cy="212" r="1.43" opacity="0.202"/>
+<circle class="cloud" cx="1020" cy="212" r="1.42" opacity="0.19"/>
+<circle class="cloud" cx="1028" cy="212" r="1.37" opacity="0.164"/>
+<circle class="cloud" cx="1036" cy="212" r="1.39" opacity="0.174"/>
+<circle class="cloud" cx="1044" cy="212" r="1.38" opacity="0.168"/>
+<circle class="cloud" cx="1052" cy="212" r="1.38" opacity="0.169"/>
+<circle class="cloud" cx="1060" cy="212" r="1.37" opacity="0.161"/>
+<circle class="cloud" cx="1068" cy="212" r="1.38" opacity="0.167"/>
+<circle class="cloud" cx="1076" cy="212" r="1.43" opacity="0.199"/>
+<circle class="cloud" cx="1084" cy="212" r="1.41" opacity="0.184"/>
+<circle class="cloud" cx="1092" cy="212" r="1.36" opacity="0.155"/>
+<circle class="cloud" cx="1100" cy="212" r="1.43" opacity="0.202"/>
+<circle class="cloud" cx="1108" cy="212" r="1.44" opacity="0.204"/>
+<circle class="cloud" cx="1116" cy="212" r="1.38" opacity="0.164"/>
+<circle class="cloud" cx="1124" cy="212" r="1.41" opacity="0.188"/>
+<circle class="cloud" cx="1132" cy="212" r="1.37" opacity="0.162"/>
+<circle class="cloud" cx="1140" cy="212" r="1.41" opacity="0.185"/>
+<circle class="cloud" cx="1148" cy="212" r="1.41" opacity="0.186"/>
+<circle class="cloud" cx="1156" cy="212" r="1.43" opacity="0.196"/>
+<circle class="cloud" cx="1164" cy="212" r="1.4" opacity="0.183"/>
+<circle class="cloud cloud--m1" cx="1172" cy="212" r="1.46" opacity="0.242"/>
+<circle class="cloud cloud--m1" cx="1180" cy="212" r="1.44" opacity="0.224"/>
+<circle class="cloud cloud--m1" cx="1188" cy="212" r="1.44" opacity="0.225"/>
+<circle class="cloud cloud--m1" cx="1196" cy="212" r="1.45" opacity="0.23"/>
+<circle class="cloud" cx="1204" cy="212" r="1.42" opacity="0.193"/>
+<circle class="cloud" cx="1212" cy="212" r="1.39" opacity="0.175"/>
+<circle class="cloud" cx="1220" cy="212" r="1.41" opacity="0.186"/>
+<circle class="cloud" cx="1228" cy="212" r="1.51" opacity="0.346"/>
+<circle class="cloud" cx="1236" cy="212" r="1.83" opacity="0.849"/>
+<circle class="cloud" cx="1020" cy="220" r="1.4" opacity="0.183"/>
+<circle class="cloud" cx="1028" cy="220" r="1.39" opacity="0.176"/>
+<circle class="cloud" cx="1036" cy="220" r="1.39" opacity="0.174"/>
+<circle class="cloud" cx="1044" cy="220" r="1.42" opacity="0.192"/>
+<circle class="cloud" cx="1052" cy="220" r="1.42" opacity="0.193"/>
+<circle class="cloud" cx="1060" cy="220" r="1.36" opacity="0.154"/>
+<circle class="cloud" cx="1068" cy="220" r="1.39" opacity="0.174"/>
+<circle class="cloud" cx="1076" cy="220" r="1.42" opacity="0.191"/>
+<circle class="cloud" cx="1084" cy="220" r="1.43" opacity="0.196"/>
+<circle class="cloud" cx="1092" cy="220" r="1.39" opacity="0.172"/>
+<circle class="cloud" cx="1100" cy="220" r="1.44" opacity="0.205"/>
+<circle class="cloud" cx="1108" cy="220" r="1.38" opacity="0.17"/>
+<circle class="cloud" cx="1116" cy="220" r="1.43" opacity="0.201"/>
+<circle class="cloud" cx="1124" cy="220" r="1.37" opacity="0.161"/>
+<circle class="cloud" cx="1132" cy="220" r="1.4" opacity="0.178"/>
+<circle class="cloud" cx="1140" cy="220" r="1.38" opacity="0.168"/>
+<circle class="cloud" cx="1148" cy="220" r="1.42" opacity="0.191"/>
+<circle class="cloud" cx="1156" cy="220" r="1.41" opacity="0.189"/>
+<circle class="cloud" cx="1164" cy="220" r="1.41" opacity="0.184"/>
+<circle class="cloud cloud--m1" cx="1172" cy="220" r="1.4" opacity="0.195"/>
+<circle class="cloud cloud--m1" cx="1180" cy="220" r="1.48" opacity="0.253"/>
+<circle class="cloud cloud--m1" cx="1188" cy="220" r="1.47" opacity="0.246"/>
+<circle class="cloud" cx="1196" cy="220" r="1.37" opacity="0.162"/>
+<circle class="cloud" cx="1204" cy="220" r="1.37" opacity="0.161"/>
+<circle class="cloud" cx="1212" cy="220" r="1.38" opacity="0.166"/>
+<circle class="cloud" cx="1220" cy="220" r="1.41" opacity="0.184"/>
+<circle class="cloud" cx="1228" cy="220" r="1.57" opacity="0.427"/>
+<circle class="cloud" cx="1236" cy="220" r="1.76" opacity="0.686"/>
+<circle class="cloud" cx="1020" cy="228" r="1.38" opacity="0.169"/>
+<circle class="cloud" cx="1028" cy="228" r="1.41" opacity="0.189"/>
+<circle class="cloud" cx="1036" cy="228" r="1.37" opacity="0.16"/>
+<circle class="cloud" cx="1044" cy="228" r="1.39" opacity="0.176"/>
+<circle class="cloud" cx="1052" cy="228" r="1.42" opacity="0.194"/>
+<circle class="cloud" cx="1060" cy="228" r="1.38" opacity="0.169"/>
+<circle class="cloud" cx="1068" cy="228" r="1.43" opacity="0.198"/>
+<circle class="cloud" cx="1076" cy="228" r="1.4" opacity="0.177"/>
+<circle class="cloud" cx="1084" cy="228" r="1.38" opacity="0.166"/>
+<circle class="cloud" cx="1092" cy="228" r="1.36" opacity="0.154"/>
+<circle class="cloud" cx="1100" cy="228" r="1.36" opacity="0.157"/>
+<circle class="cloud" cx="1108" cy="228" r="1.38" opacity="0.164"/>
+<circle class="cloud" cx="1116" cy="228" r="1.41" opacity="0.185"/>
+<circle class="cloud" cx="1124" cy="228" r="1.36" opacity="0.155"/>
+<circle class="cloud" cx="1132" cy="228" r="1.42" opacity="0.194"/>
+<circle class="cloud" cx="1140" cy="228" r="1.39" opacity="0.174"/>
+<circle class="cloud" cx="1148" cy="228" r="1.38" opacity="0.167"/>
+<circle class="cloud" cx="1156" cy="228" r="1.43" opacity="0.197"/>
+<circle class="cloud cloud--m1" cx="1164" cy="228" r="1.41" opacity="0.201"/>
+<circle class="cloud cloud--m1" cx="1172" cy="228" r="1.46" opacity="0.243"/>
+<circle class="cloud cloud--m1" cx="1180" cy="228" r="1.46" opacity="0.237"/>
+<circle class="cloud" cx="1188" cy="228" r="1.44" opacity="0.203"/>
+<circle class="cloud" cx="1196" cy="228" r="1.36" opacity="0.156"/>
+<circle class="cloud" cx="1204" cy="228" r="1.42" opacity="0.191"/>
+<circle class="cloud" cx="1212" cy="228" r="1.44" opacity="0.204"/>
+<circle class="cloud" cx="1220" cy="228" r="1.37" opacity="0.158"/>
+<circle class="cloud" cx="1228" cy="228" r="1.51" opacity="0.323"/>
+<circle class="cloud" cx="1236" cy="228" r="1.72" opacity="0.677"/>
+<circle class="cloud" cx="1244" cy="228" r="1.79" opacity="0.765"/>
+<circle class="cloud cloud--m0" cx="1020" cy="236" r="1.42" opacity="0.225"/>
+<circle class="cloud cloud--m0" cx="1028" cy="236" r="1.36" opacity="0.18"/>
+<circle class="cloud cloud--m0" cx="1036" cy="236" r="1.41" opacity="0.217"/>
+<circle class="cloud cloud--m0" cx="1044" cy="236" r="1.38" opacity="0.189"/>
+<circle class="cloud cloud--m0" cx="1052" cy="236" r="1.43" opacity="0.23"/>
+<circle class="cloud cloud--m0" cx="1060" cy="236" r="1.42" opacity="0.224"/>
+<circle class="cloud cloud--m0" cx="1068" cy="236" r="1.36" opacity="0.178"/>
+<circle class="cloud cloud--m0" cx="1076" cy="236" r="1.43" opacity="0.228"/>
+<circle class="cloud cloud--m0" cx="1084" cy="236" r="1.36" opacity="0.179"/>
+<circle class="cloud cloud--m0" cx="1092" cy="236" r="1.42" opacity="0.22"/>
+<circle class="cloud cloud--m0" cx="1100" cy="236" r="1.4" opacity="0.204"/>
+<circle class="cloud cloud--m0" cx="1108" cy="236" r="1.43" opacity="0.232"/>
+<circle class="cloud cloud--m0" cx="1116" cy="236" r="1.36" opacity="0.177"/>
+<circle class="cloud cloud--m0" cx="1124" cy="236" r="1.43" opacity="0.231"/>
+<circle class="cloud cloud--m0" cx="1132" cy="236" r="1.41" opacity="0.215"/>
+<circle class="cloud cloud--m0" cx="1140" cy="236" r="1.4" opacity="0.208"/>
+<circle class="cloud cloud--m0" cx="1148" cy="236" r="1.4" opacity="0.205"/>
+<circle class="cloud cloud--m0" cx="1156" cy="236" r="1.42" opacity="0.22"/>
+<circle class="cloud cloud--m0" cx="1164" cy="236" r="1.4" opacity="0.207"/>
+<circle class="cloud cloud--m1" cx="1172" cy="236" r="1.41" opacity="0.23"/>
+<circle class="cloud cloud--m0" cx="1180" cy="236" r="1.37" opacity="0.182"/>
+<circle class="cloud cloud--m0" cx="1188" cy="236" r="1.4" opacity="0.209"/>
+<circle class="cloud cloud--m0" cx="1196" cy="236" r="1.39" opacity="0.198"/>
+<circle class="cloud cloud--m0" cx="1204" cy="236" r="1.42" opacity="0.225"/>
+<circle class="cloud cloud--m0" cx="1212" cy="236" r="1.37" opacity="0.188"/>
+<circle class="cloud cloud--m0" cx="1220" cy="236" r="1.41" opacity="0.214"/>
+<circle class="cloud cloud--m0" cx="1228" cy="236" r="1.56" opacity="0.47"/>
+<circle class="cloud cloud--m0" cx="1236" cy="236" r="1.81" opacity="0.922"/>
+<circle class="cloud cloud--m0" cx="1020" cy="244" r="1.38" opacity="0.196"/>
+<circle class="cloud cloud--m0" cx="1028" cy="244" r="1.37" opacity="0.188"/>
+<circle class="cloud cloud--m0" cx="1036" cy="244" r="1.42" opacity="0.223"/>
+<circle class="cloud cloud--m0" cx="1044" cy="244" r="1.42" opacity="0.224"/>
+<circle class="cloud cloud--m0" cx="1052" cy="244" r="1.44" opacity="0.238"/>
+<circle class="cloud cloud--m0" cx="1060" cy="244" r="1.39" opacity="0.196"/>
+<circle class="cloud cloud--m0" cx="1068" cy="244" r="1.41" opacity="0.216"/>
+<circle class="cloud cloud--m0" cx="1076" cy="244" r="1.44" opacity="0.234"/>
+<circle class="cloud cloud--m0" cx="1084" cy="244" r="1.38" opacity="0.192"/>
+<circle class="cloud cloud--m0" cx="1092" cy="244" r="1.37" opacity="0.183"/>
+<circle class="cloud cloud--m0" cx="1100" cy="244" r="1.39" opacity="0.197"/>
+<circle class="cloud cloud--m0" cx="1108" cy="244" r="1.39" opacity="0.197"/>
+<circle class="cloud cloud--m0" cx="1116" cy="244" r="1.37" opacity="0.187"/>
+<circle class="cloud cloud--m0" cx="1124" cy="244" r="1.4" opacity="0.206"/>
+<circle class="cloud cloud--m0" cx="1132" cy="244" r="1.41" opacity="0.215"/>
+<circle class="cloud cloud--m0" cx="1140" cy="244" r="1.43" opacity="0.228"/>
+<circle class="cloud cloud--m0" cx="1148" cy="244" r="1.4" opacity="0.206"/>
+<circle class="cloud cloud--m0" cx="1156" cy="244" r="1.41" opacity="0.211"/>
+<circle class="cloud cloud--m0" cx="1164" cy="244" r="1.37" opacity="0.183"/>
+<circle class="cloud cloud--m0" cx="1172" cy="244" r="1.36" opacity="0.179"/>
+<circle class="cloud cloud--m0" cx="1180" cy="244" r="1.41" opacity="0.217"/>
+<circle class="cloud cloud--m0" cx="1188" cy="244" r="1.37" opacity="0.183"/>
+<circle class="cloud cloud--m0" cx="1196" cy="244" r="1.4" opacity="0.205"/>
+<circle class="cloud cloud--m0" cx="1204" cy="244" r="1.42" opacity="0.218"/>
+<circle class="cloud cloud--m0" cx="1212" cy="244" r="1.39" opacity="0.202"/>
+<circle class="cloud cloud--m0" cx="1220" cy="244" r="1.37" opacity="0.184"/>
+<circle class="cloud cloud--m0" cx="1228" cy="244" r="1.5" opacity="0.391"/>
+<circle class="cloud cloud--m0" cx="1236" cy="244" r="1.83" opacity="0.96"/>
+<circle class="cloud cloud--m0" cx="1020" cy="252" r="1.39" opacity="0.2"/>
+<circle class="cloud cloud--m0" cx="1028" cy="252" r="1.4" opacity="0.204"/>
+<circle class="cloud cloud--m0" cx="1036" cy="252" r="1.42" opacity="0.223"/>
+<circle class="cloud cloud--m0" cx="1044" cy="252" r="1.41" opacity="0.216"/>
+<circle class="cloud cloud--m0" cx="1052" cy="252" r="1.41" opacity="0.216"/>
+<circle class="cloud cloud--m0" cx="1060" cy="252" r="1.42" opacity="0.222"/>
+<circle class="cloud cloud--m0" cx="1068" cy="252" r="1.37" opacity="0.184"/>
+<circle class="cloud cloud--m0" cx="1076" cy="252" r="1.43" opacity="0.23"/>
+<circle class="cloud cloud--m0" cx="1084" cy="252" r="1.37" opacity="0.182"/>
+<circle class="cloud cloud--m0" cx="1092" cy="252" r="1.37" opacity="0.183"/>
+<circle class="cloud cloud--m0" cx="1100" cy="252" r="1.41" opacity="0.213"/>
+<circle class="cloud cloud--m0" cx="1108" cy="252" r="1.41" opacity="0.213"/>
+<circle class="cloud cloud--m0" cx="1116" cy="252" r="1.36" opacity="0.18"/>
+<circle class="cloud cloud--m0" cx="1124" cy="252" r="1.43" opacity="0.23"/>
+<circle class="cloud cloud--m0" cx="1132" cy="252" r="1.39" opacity="0.199"/>
+<circle class="cloud cloud--m0" cx="1140" cy="252" r="1.42" opacity="0.218"/>
+<circle class="cloud cloud--m0" cx="1148" cy="252" r="1.43" opacity="0.232"/>
+<circle class="cloud cloud--m0" cx="1156" cy="252" r="1.38" opacity="0.189"/>
+<circle class="cloud cloud--m0" cx="1164" cy="252" r="1.37" opacity="0.186"/>
+<circle class="cloud cloud--m0" cx="1172" cy="252" r="1.44" opacity="0.233"/>
+<circle class="cloud cloud--m0" cx="1180" cy="252" r="1.44" opacity="0.234"/>
+<circle class="cloud cloud--m0" cx="1188" cy="252" r="1.42" opacity="0.224"/>
+<circle class="cloud cloud--m0" cx="1196" cy="252" r="1.37" opacity="0.182"/>
+<circle class="cloud cloud--m0" cx="1204" cy="252" r="1.49" opacity="0.353"/>
+<circle class="cloud cloud--m0" cx="1212" cy="252" r="1.5" opacity="0.393"/>
+<circle class="cloud cloud--m0" cx="1220" cy="252" r="1.49" opacity="0.38"/>
+<circle class="cloud cloud--m0" cx="1228" cy="252" r="1.74" opacity="0.811"/>
+<circle class="cloud cloud--m0" cx="1236" cy="252" r="1.84" opacity="1"/>
+<circle class="cloud cloud--m0" cx="1020" cy="260" r="1.56" opacity="0.475"/>
+<circle class="cloud cloud--m0" cx="1028" cy="260" r="1.55" opacity="0.462"/>
+<circle class="cloud cloud--m0" cx="1036" cy="260" r="1.53" opacity="0.431"/>
+<circle class="cloud cloud--m0" cx="1044" cy="260" r="1.55" opacity="0.457"/>
+<circle class="cloud cloud--m0" cx="1052" cy="260" r="1.5" opacity="0.387"/>
+<circle class="cloud cloud--m0" cx="1060" cy="260" r="1.5" opacity="0.387"/>
+<circle class="cloud cloud--m0" cx="1068" cy="260" r="1.56" opacity="0.474"/>
+<circle class="cloud cloud--m0" cx="1076" cy="260" r="1.53" opacity="0.432"/>
+<circle class="cloud cloud--m0" cx="1084" cy="260" r="1.58" opacity="0.497"/>
+<circle class="cloud cloud--m0" cx="1092" cy="260" r="1.54" opacity="0.45"/>
+<circle class="cloud cloud--m0" cx="1100" cy="260" r="1.57" opacity="0.485"/>
+<circle class="cloud cloud--m0" cx="1108" cy="260" r="1.58" opacity="0.502"/>
+<circle class="cloud cloud--m0" cx="1116" cy="260" r="1.54" opacity="0.441"/>
+<circle class="cloud cloud--m0" cx="1124" cy="260" r="1.55" opacity="0.456"/>
+<circle class="cloud cloud--m0" cx="1132" cy="260" r="1.52" opacity="0.42"/>
+<circle class="cloud cloud--m0" cx="1140" cy="260" r="1.51" opacity="0.402"/>
+<circle class="cloud cloud--m0" cx="1148" cy="260" r="1.53" opacity="0.43"/>
+<circle class="cloud cloud--m0" cx="1156" cy="260" r="1.53" opacity="0.433"/>
+<circle class="cloud cloud--m0" cx="1164" cy="260" r="1.51" opacity="0.4"/>
+<circle class="cloud cloud--m0" cx="1172" cy="260" r="1.52" opacity="0.423"/>
+<circle class="cloud cloud--m0" cx="1180" cy="260" r="1.54" opacity="0.439"/>
+<circle class="cloud cloud--m0" cx="1188" cy="260" r="1.53" opacity="0.432"/>
+<circle class="cloud cloud--m0" cx="1196" cy="260" r="1.57" opacity="0.484"/>
+<circle class="cloud cloud--m0" cx="1204" cy="260" r="1.67" opacity="0.676"/>
+<circle class="cloud cloud--m0" cx="1212" cy="260" r="1.77" opacity="0.825"/>
+<circle class="cloud cloud--m0" cx="1220" cy="260" r="1.81" opacity="0.913"/>
+<circle class="cloud cloud--m0" cx="1228" cy="260" r="1.81" opacity="0.931"/>
+<circle class="cloud cloud--m0" cx="1020" cy="268" r="1.84" opacity="0.999"/>
+<circle class="cloud cloud--m0" cx="1028" cy="268" r="1.82" opacity="0.935"/>
+<circle class="cloud cloud--m0" cx="1036" cy="268" r="1.83" opacity="0.982"/>
+<circle class="cloud cloud--m0" cx="1044" cy="268" r="1.76" opacity="0.79"/>
+<circle class="cloud cloud--m0" cx="1052" cy="268" r="1.79" opacity="0.863"/>
+<circle class="cloud cloud--m0" cx="1060" cy="268" r="1.82" opacity="0.956"/>
+<circle class="cloud cloud--m0" cx="1068" cy="268" r="1.85" opacity="1"/>
+<circle class="cloud cloud--m0" cx="1076" cy="268" r="1.81" opacity="0.918"/>
+<circle class="cloud cloud--m0" cx="1084" cy="268" r="1.79" opacity="0.884"/>
+<circle class="cloud cloud--m0" cx="1092" cy="268" r="1.82" opacity="0.954"/>
+<circle class="cloud cloud--m0" cx="1100" cy="268" r="1.85" opacity="1"/>
+<circle class="cloud cloud--m0" cx="1108" cy="268" r="1.8" opacity="0.899"/>
+<circle class="cloud cloud--m0" cx="1116" cy="268" r="1.79" opacity="0.884"/>
+<circle class="cloud cloud--m0" cx="1124" cy="268" r="1.77" opacity="0.814"/>
+<circle class="cloud cloud--m0" cx="1132" cy="268" r="1.79" opacity="0.88"/>
+<circle class="cloud cloud--m0" cx="1140" cy="268" r="1.84" opacity="0.997"/>
+<circle class="cloud cloud--m0" cx="1148" cy="268" r="1.84" opacity="1"/>
+<circle class="cloud cloud--m0" cx="1156" cy="268" r="1.82" opacity="0.951"/>
+<circle class="cloud cloud--m0" cx="1164" cy="268" r="1.82" opacity="0.938"/>
+<circle class="cloud cloud--m0" cx="1172" cy="268" r="1.84" opacity="0.995"/>
+<circle class="cloud cloud--m0" cx="1180" cy="268" r="1.75" opacity="0.775"/>
+<circle class="cloud cloud--m0" cx="1188" cy="268" r="1.83" opacity="0.969"/>
+<circle class="cloud cloud--m0" cx="1196" cy="268" r="1.76" opacity="0.794"/>
+<circle class="cloud cloud--m0" cx="1204" cy="268" r="1.84" opacity="1"/>
+</g>
+<g id="layer-disks">
+<circle class="disks disks--m3" cx="852" cy="196" r="2.23" opacity="1"/>
+<circle class="disks disks--m3" cx="860" cy="196" r="2.21" opacity="1"/>
+<circle class="disks disks--m3" cx="868" cy="196" r="2.14" opacity="1"/>
+<circle class="disks disks--m3" cx="876" cy="196" r="2.15" opacity="1"/>
+<circle class="disks disks--m3" cx="884" cy="196" r="2.18" opacity="1"/>
+<circle class="disks disks--m3" cx="892" cy="196" r="2.2" opacity="1"/>
+<circle class="disks disks--m3" cx="900" cy="196" r="2.22" opacity="1"/>
+<circle class="disks disks--m3" cx="908" cy="196" r="2.18" opacity="1"/>
+<circle class="disks disks--m3" cx="916" cy="196" r="2.24" opacity="1"/>
+<circle class="disks disks--m3" cx="924" cy="196" r="2.21" opacity="1"/>
+<circle class="disks disks--m3" cx="932" cy="196" r="2.24" opacity="1"/>
+<circle class="disks disks--m3" cx="940" cy="196" r="2.24" opacity="1"/>
+<circle class="disks disks--m3" cx="948" cy="196" r="2.25" opacity="1"/>
+<circle class="disks disks--m3" cx="956" cy="196" r="2.25" opacity="1"/>
+<circle class="disks disks--m3" cx="964" cy="196" r="2.23" opacity="1"/>
+<circle class="disks disks--m3" cx="828" cy="204" r="2.13" opacity="1"/>
+<circle class="disks disks--m3" cx="836" cy="204" r="2.24" opacity="1"/>
+<circle class="disks disks--m3" cx="844" cy="204" r="2.13" opacity="1"/>
+<circle class="disks disks--m3" cx="852" cy="204" r="2.02" opacity="1"/>
+<circle class="disks disks--m3" cx="860" cy="204" r="1.89" opacity="0.873"/>
+<circle class="disks disks--m3" cx="868" cy="204" r="1.95" opacity="0.97"/>
+<circle class="disks disks--m3" cx="876" cy="204" r="1.94" opacity="0.948"/>
+<circle class="disks disks--m3" cx="884" cy="204" r="1.91" opacity="0.902"/>
+<circle class="disks disks--m3" cx="892" cy="204" r="1.91" opacity="0.901"/>
+<circle class="disks disks--m3" cx="900" cy="204" r="1.86" opacity="0.803"/>
+<circle class="disks disks--m3" cx="908" cy="204" r="1.89" opacity="0.868"/>
+<circle class="disks disks--m3" cx="916" cy="204" r="1.89" opacity="0.866"/>
+<circle class="disks disks--m3" cx="924" cy="204" r="1.87" opacity="0.826"/>
+<circle class="disks disks--m3" cx="932" cy="204" r="1.96" opacity="0.993"/>
+<circle class="disks disks--m3" cx="940" cy="204" r="1.9" opacity="0.88"/>
+<circle class="disks disks--m3" cx="948" cy="204" r="1.96" opacity="0.991"/>
+<circle class="disks disks--m3" cx="956" cy="204" r="1.85" opacity="0.796"/>
+<circle class="disks disks--m3" cx="964" cy="204" r="2.07" opacity="1"/>
+<circle class="disks disks--m3" cx="972" cy="204" r="2.17" opacity="1"/>
+<circle class="disks disks--m3" cx="980" cy="204" r="2.15" opacity="1"/>
+<circle class="disks disks--m3" cx="988" cy="204" r="2.24" opacity="1"/>
+<circle class="disks disks--m3" cx="812" cy="212" r="2.21" opacity="1"/>
+<circle class="disks disks--m3" cx="820" cy="212" r="2.12" opacity="1"/>
+<circle class="disks disks--m3" cx="828" cy="212" r="2.09" opacity="1"/>
+<circle class="disks disks--m3" cx="836" cy="212" r="1.94" opacity="0.961"/>
+<circle class="disks disks--m3" cx="844" cy="212" r="1.92" opacity="0.919"/>
+<circle class="disks disks--m3" cx="852" cy="212" r="1.89" opacity="0.86"/>
+<circle class="disks disks--m3" cx="860" cy="212" r="1.81" opacity="0.684"/>
+<circle class="disks disks--m3" cx="868" cy="212" r="1.79" opacity="0.66"/>
+<circle class="disks disks--m3" cx="876" cy="212" r="1.77" opacity="0.635"/>
+<circle class="disks disks--m3" cx="884" cy="212" r="1.75" opacity="0.61"/>
+<circle class="disks disks--m3" cx="892" cy="212" r="1.72" opacity="0.557"/>
+<circle class="disks disks--m3" cx="900" cy="212" r="1.8" opacity="0.674"/>
+<circle class="disks disks--m3" cx="908" cy="212" r="1.79" opacity="0.663"/>
+<circle class="disks disks--m3" cx="916" cy="212" r="1.72" opacity="0.562"/>
+<circle class="disks disks--m3" cx="924" cy="212" r="1.78" opacity="0.652"/>
+<circle class="disks disks--m3" cx="932" cy="212" r="1.76" opacity="0.615"/>
+<circle class="disks disks--m3" cx="940" cy="212" r="1.77" opacity="0.631"/>
+<circle class="disks disks--m3" cx="948" cy="212" r="1.72" opacity="0.564"/>
+<circle class="disks disks--m3" cx="956" cy="212" r="1.79" opacity="0.656"/>
+<circle class="disks disks--m3" cx="964" cy="212" r="1.84" opacity="0.764"/>
+<circle class="disks disks--m3" cx="972" cy="212" r="1.86" opacity="0.802"/>
+<circle class="disks disks--m3" cx="980" cy="212" r="1.91" opacity="0.899"/>
+<circle class="disks disks--m3" cx="988" cy="212" r="2.07" opacity="1"/>
+<circle class="disks disks--m3" cx="996" cy="212" r="2.15" opacity="1"/>
+<circle class="disks disks--m3" cx="1004" cy="212" r="2.2" opacity="1"/>
+<circle class="disks disks--m3" cx="804" cy="220" r="2.41" opacity="1"/>
+<circle class="disks disks--m3" cx="812" cy="220" r="2.08" opacity="1"/>
+<circle class="disks disks--m3" cx="820" cy="220" r="1.91" opacity="0.91"/>
+<circle class="disks disks--m3" cx="828" cy="220" r="1.84" opacity="0.767"/>
+<circle class="disks disks--m3" cx="836" cy="220" r="1.74" opacity="0.595"/>
+<circle class="disks disks--m3" cx="844" cy="220" r="1.78" opacity="0.653"/>
+<circle class="disks disks--m3" cx="852" cy="220" r="1.76" opacity="0.62"/>
+<circle class="disks disks--m3" cx="860" cy="220" r="1.73" opacity="0.582"/>
+<circle class="disks disks--m3" cx="868" cy="220" r="1.82" opacity="0.703"/>
+<circle class="disks disks--m3" cx="876" cy="220" r="1.78" opacity="0.645"/>
+<circle class="disks disks--m3" cx="884" cy="220" r="1.8" opacity="0.671"/>
+<circle class="disks disks--m3" cx="892" cy="220" r="1.76" opacity="0.612"/>
+<circle class="disks disks--m3" cx="900" cy="220" r="1.81" opacity="0.684"/>
+<circle class="disks disks--m3" cx="908" cy="220" r="1.75" opacity="0.602"/>
+<circle class="disks disks--m3" cx="916" cy="220" r="1.78" opacity="0.645"/>
+<circle class="disks disks--m3" cx="924" cy="220" r="1.78" opacity="0.641"/>
+<circle class="disks disks--m3" cx="932" cy="220" r="1.75" opacity="0.611"/>
+<circle class="disks disks--m3" cx="940" cy="220" r="1.78" opacity="0.643"/>
+<circle class="disks disks--m3" cx="948" cy="220" r="1.79" opacity="0.665"/>
+<circle class="disks disks--m3" cx="956" cy="220" r="1.74" opacity="0.595"/>
+<circle class="disks disks--m3" cx="964" cy="220" r="1.79" opacity="0.659"/>
+<circle class="disks disks--m3" cx="972" cy="220" r="1.76" opacity="0.625"/>
+<circle class="disks disks--m3" cx="980" cy="220" r="1.72" opacity="0.565"/>
+<circle class="disks disks--m3" cx="988" cy="220" r="1.87" opacity="0.821"/>
+<circle class="disks disks--m3" cx="996" cy="220" r="1.91" opacity="0.907"/>
+<circle class="disks disks--m3" cx="1004" cy="220" r="2.06" opacity="1"/>
+<circle class="disks disks--m3" cx="1012" cy="220" r="2.38" opacity="1"/>
+<circle class="disks disks--m2" cx="804" cy="228" r="2.2" opacity="1"/>
+<circle class="disks disks--m3" cx="812" cy="228" r="2.08" opacity="1"/>
+<circle class="disks disks--m3" cx="820" cy="228" r="1.82" opacity="0.703"/>
+<circle class="disks disks--m3" cx="828" cy="228" r="1.77" opacity="0.633"/>
+<circle class="disks disks--m3" cx="836" cy="228" r="1.78" opacity="0.647"/>
+<circle class="disks disks--m3" cx="844" cy="228" r="1.78" opacity="0.642"/>
+<circle class="disks disks--m3" cx="852" cy="228" r="1.75" opacity="0.603"/>
+<circle class="disks disks--m3" cx="860" cy="228" r="1.74" opacity="0.594"/>
+<circle class="disks disks--m3" cx="868" cy="228" r="1.72" opacity="0.567"/>
+<circle class="disks disks--m3" cx="876" cy="228" r="1.73" opacity="0.571"/>
+<circle class="disks disks--m3" cx="884" cy="228" r="1.74" opacity="0.584"/>
+<circle class="disks disks--m3" cx="892" cy="228" r="1.75" opacity="0.601"/>
+<circle class="disks disks--m3" cx="900" cy="228" r="1.78" opacity="0.651"/>
+<circle class="disks disks--m3" cx="908" cy="228" r="1.74" opacity="0.589"/>
+<circle class="disks disks--m3" cx="916" cy="228" r="1.81" opacity="0.689"/>
+<circle class="disks disks--m3" cx="924" cy="228" r="1.72" opacity="0.569"/>
+<circle class="disks disks--m3" cx="932" cy="228" r="1.72" opacity="0.56"/>
+<circle class="disks disks--m3" cx="940" cy="228" r="1.78" opacity="0.642"/>
+<circle class="disks disks--m3" cx="948" cy="228" r="1.77" opacity="0.628"/>
+<circle class="disks disks--m3" cx="956" cy="228" r="1.77" opacity="0.629"/>
+<circle class="disks disks--m3" cx="964" cy="228" r="1.77" opacity="0.63"/>
+<circle class="disks disks--m3" cx="972" cy="228" r="1.81" opacity="0.695"/>
+<circle class="disks disks--m3" cx="980" cy="228" r="1.73" opacity="0.576"/>
+<circle class="disks disks--m3" cx="988" cy="228" r="1.72" opacity="0.56"/>
+<circle class="disks disks--m3" cx="996" cy="228" r="1.8" opacity="0.68"/>
+<circle class="disks disks--m3" cx="1004" cy="228" r="2.15" opacity="1"/>
+<circle class="disks disks--m1" cx="1012" cy="228" r="2.14" opacity="1"/>
+<circle class="disks disks--m2" cx="804" cy="236" r="2.1" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="236" r="1.9" opacity="0.755"/>
+<circle class="disks disks--m2" cx="820" cy="236" r="1.86" opacity="1"/>
+<circle class="disks disks--m3" cx="828" cy="236" r="1.98" opacity="1"/>
+<circle class="disks disks--m3" cx="836" cy="236" r="1.89" opacity="1"/>
+<circle class="disks disks--m3" cx="844" cy="236" r="1.74" opacity="0.587"/>
+<circle class="disks disks--m3" cx="852" cy="236" r="1.74" opacity="0.59"/>
+<circle class="disks disks--m3" cx="860" cy="236" r="1.74" opacity="0.585"/>
+<circle class="disks disks--m3" cx="868" cy="236" r="1.82" opacity="0.697"/>
+<circle class="disks disks--m3" cx="876" cy="236" r="1.77" opacity="0.632"/>
+<circle class="disks disks--m3" cx="884" cy="236" r="1.81" opacity="0.688"/>
+<circle class="disks disks--m3" cx="892" cy="236" r="1.81" opacity="0.697"/>
+<circle class="disks disks--m3" cx="900" cy="236" r="1.79" opacity="0.661"/>
+<circle class="disks disks--m3" cx="908" cy="236" r="1.73" opacity="0.578"/>
+<circle class="disks disks--m3" cx="916" cy="236" r="1.79" opacity="0.663"/>
+<circle class="disks disks--m3" cx="924" cy="236" r="1.82" opacity="0.703"/>
+<circle class="disks disks--m3" cx="932" cy="236" r="1.82" opacity="0.703"/>
+<circle class="disks disks--m3" cx="940" cy="236" r="1.79" opacity="0.657"/>
+<circle class="disks disks--m3" cx="948" cy="236" r="1.8" opacity="0.68"/>
+<circle class="disks disks--m3" cx="956" cy="236" r="1.78" opacity="0.644"/>
+<circle class="disks disks--m3" cx="964" cy="236" r="1.8" opacity="0.679"/>
+<circle class="disks disks--m3" cx="972" cy="236" r="1.73" opacity="0.581"/>
+<circle class="disks disks--m3" cx="980" cy="236" r="1.96" opacity="1"/>
+<circle class="disks disks--m3" cx="988" cy="236" r="1.95" opacity="1"/>
+<circle class="disks disks--m1" cx="996" cy="236" r="1.88" opacity="1"/>
+<circle class="disks disks--m1" cx="1004" cy="236" r="1.86" opacity="0.697"/>
+<circle class="disks disks--m1" cx="1012" cy="236" r="2.11" opacity="1"/>
+<circle class="disks disks--m2" cx="804" cy="244" r="2.16" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="244" r="1.86" opacity="0.694"/>
+<circle class="disks disks--m2" cx="820" cy="244" r="1.71" opacity="0.478"/>
+<circle class="disks disks--m2" cx="828" cy="244" r="1.72" opacity="0.484"/>
+<circle class="disks disks--m2" cx="836" cy="244" r="1.93" opacity="1"/>
+<circle class="disks disks--m2" cx="844" cy="244" r="1.89" opacity="1"/>
+<circle class="disks disks--m3" cx="852" cy="244" r="1.98" opacity="1"/>
+<circle class="disks disks--m3" cx="860" cy="244" r="2" opacity="1"/>
+<circle class="disks disks--m3" cx="868" cy="244" r="1.95" opacity="1"/>
+<circle class="disks disks--m3" cx="876" cy="244" r="2" opacity="1"/>
+<circle class="disks disks--m3" cx="884" cy="244" r="1.93" opacity="1"/>
+<circle class="disks disks--m3" cx="892" cy="244" r="1.93" opacity="1"/>
+<circle class="disks disks--m3" cx="900" cy="244" r="1.9" opacity="1"/>
+<circle class="disks disks--m3" cx="908" cy="244" r="1.73" opacity="0.573"/>
+<circle class="disks disks--m3" cx="916" cy="244" r="2" opacity="1"/>
+<circle class="disks disks--m3" cx="924" cy="244" r="2" opacity="1"/>
+<circle class="disks disks--m3" cx="932" cy="244" r="1.89" opacity="1"/>
+<circle class="disks disks--m3" cx="940" cy="244" r="1.96" opacity="1"/>
+<circle class="disks disks--m3" cx="948" cy="244" r="1.97" opacity="1"/>
+<circle class="disks disks--m3" cx="956" cy="244" r="1.95" opacity="1"/>
+<circle class="disks disks--m3" cx="964" cy="244" r="1.96" opacity="1"/>
+<circle class="disks disks--m0" cx="972" cy="244" r="1.89" opacity="1"/>
+<circle class="disks disks--m0" cx="980" cy="244" r="1.87" opacity="1"/>
+<circle class="disks disks--m1" cx="988" cy="244" r="1.66" opacity="0.415"/>
+<circle class="disks disks--m1" cx="996" cy="244" r="1.73" opacity="0.496"/>
+<circle class="disks disks--m1" cx="1004" cy="244" r="1.85" opacity="0.682"/>
+<circle class="disks disks--m1" cx="1012" cy="244" r="2.16" opacity="1"/>
+<circle class="disks disks--m2" cx="804" cy="252" r="2.2" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="252" r="1.84" opacity="0.675"/>
+<circle class="disks disks--m2" cx="820" cy="252" r="1.72" opacity="0.486"/>
+<circle class="disks disks--m2" cx="828" cy="252" r="1.76" opacity="0.529"/>
+<circle class="disks disks--m2" cx="836" cy="252" r="1.75" opacity="0.517"/>
+<circle class="disks disks--m2" cx="844" cy="252" r="1.76" opacity="0.539"/>
+<circle class="disks" cx="852" cy="252" r="1.74" opacity="0.455"/>
+<circle class="disks" cx="860" cy="252" r="1.67" opacity="0.39"/>
+<circle class="disks" cx="868" cy="252" r="1.75" opacity="0.465"/>
+<circle class="disks" cx="876" cy="252" r="1.84" opacity="1"/>
+<circle class="disks" cx="884" cy="252" r="1.82" opacity="1"/>
+<circle class="disks" cx="892" cy="252" r="1.84" opacity="1"/>
+<circle class="disks" cx="900" cy="252" r="1.84" opacity="1"/>
+<circle class="disks" cx="908" cy="252" r="1.87" opacity="1"/>
+<circle class="disks" cx="916" cy="252" r="1.83" opacity="1"/>
+<circle class="disks" cx="924" cy="252" r="1.92" opacity="1"/>
+<circle class="disks" cx="932" cy="252" r="1.92" opacity="1"/>
+<circle class="disks" cx="940" cy="252" r="1.91" opacity="1"/>
+<circle class="disks disks--m0" cx="948" cy="252" r="1.73" opacity="0.468"/>
+<circle class="disks disks--m0" cx="956" cy="252" r="1.73" opacity="0.477"/>
+<circle class="disks disks--m0" cx="964" cy="252" r="1.71" opacity="0.451"/>
+<circle class="disks disks--m0" cx="980" cy="252" r="1.67" opacity="0.405"/>
+<circle class="disks disks--m1" cx="996" cy="252" r="1.68" opacity="0.437"/>
+<circle class="disks disks--m1" cx="1004" cy="252" r="1.79" opacity="0.601"/>
+<circle class="disks disks--m1" cx="1012" cy="252" r="2.14" opacity="1"/>
+<circle class="disks disks--m2" cx="804" cy="260" r="2.11" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="260" r="1.84" opacity="0.675"/>
+<circle class="disks disks--m2" cx="820" cy="260" r="1.72" opacity="0.49"/>
+<circle class="disks disks--m2" cx="828" cy="260" r="1.72" opacity="0.485"/>
+<circle class="disks disks--m2" cx="836" cy="260" r="1.72" opacity="0.484"/>
+<circle class="disks disks--m2" cx="844" cy="260" r="1.69" opacity="0.448"/>
+<circle class="disks" cx="852" cy="260" r="1.67" opacity="0.39"/>
+<circle class="disks" cx="860" cy="260" r="1.73" opacity="0.451"/>
+<circle class="disks" cx="868" cy="260" r="1.67" opacity="0.393"/>
+<circle class="disks" cx="876" cy="260" r="1.73" opacity="0.45"/>
+<circle class="disks" cx="884" cy="260" r="1.67" opacity="0.395"/>
+<circle class="disks" cx="892" cy="260" r="1.72" opacity="0.443"/>
+<circle class="disks" cx="900" cy="260" r="1.67" opacity="0.391"/>
+<circle class="disks" cx="908" cy="260" r="1.72" opacity="0.439"/>
+<circle class="disks" cx="916" cy="260" r="1.66" opacity="0.378"/>
+<circle class="disks" cx="924" cy="260" r="1.7" opacity="0.418"/>
+<circle class="disks" cx="932" cy="260" r="1.7" opacity="0.421"/>
+<circle class="disks" cx="940" cy="260" r="1.71" opacity="0.43"/>
+<circle class="disks disks--m0" cx="948" cy="260" r="1.75" opacity="0.49"/>
+<circle class="disks disks--m0" cx="956" cy="260" r="1.7" opacity="0.44"/>
+<circle class="disks disks--m0" cx="964" cy="260" r="1.65" opacity="0.392"/>
+<circle class="disks disks--m0" cx="980" cy="260" r="1.66" opacity="0.401"/>
+<circle class="disks disks--m1" cx="996" cy="260" r="1.73" opacity="0.495"/>
+<circle class="disks disks--m1" cx="1004" cy="260" r="1.82" opacity="0.639"/>
+<circle class="disks disks--m1" cx="1012" cy="260" r="2.11" opacity="1"/>
+<circle class="disks disks--m2" cx="804" cy="268" r="2.19" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="268" r="1.84" opacity="0.673"/>
+<circle class="disks disks--m2" cx="820" cy="268" r="1.71" opacity="0.474"/>
+<circle class="disks disks--m2" cx="828" cy="268" r="1.77" opacity="0.542"/>
+<circle class="disks disks--m2" cx="836" cy="268" r="1.72" opacity="0.483"/>
+<circle class="disks disks--m2" cx="844" cy="268" r="1.76" opacity="0.531"/>
+<circle class="disks" cx="852" cy="268" r="1.66" opacity="0.38"/>
+<circle class="disks" cx="860" cy="268" r="1.73" opacity="0.446"/>
+<circle class="disks" cx="868" cy="268" r="1.75" opacity="0.468"/>
+<circle class="disks" cx="876" cy="268" r="1.67" opacity="0.388"/>
+<circle class="disks" cx="884" cy="268" r="1.7" opacity="0.424"/>
+<circle class="disks" cx="892" cy="268" r="1.71" opacity="0.427"/>
+<circle class="disks" cx="900" cy="268" r="1.7" opacity="0.417"/>
+<circle class="disks" cx="908" cy="268" r="1.67" opacity="0.392"/>
+<circle class="disks" cx="916" cy="268" r="1.72" opacity="0.438"/>
+<circle class="disks" cx="924" cy="268" r="1.71" opacity="0.428"/>
+<circle class="disks" cx="932" cy="268" r="1.69" opacity="0.408"/>
+<circle class="disks" cx="940" cy="268" r="1.67" opacity="0.388"/>
+<circle class="disks disks--m0" cx="948" cy="268" r="1.67" opacity="0.412"/>
+<circle class="disks disks--m0" cx="956" cy="268" r="1.7" opacity="0.438"/>
+<circle class="disks disks--m0" cx="964" cy="268" r="1.71" opacity="0.451"/>
+<circle class="disks disks--m0" cx="972" cy="268" r="1.75" opacity="0.489"/>
+<circle class="disks disks--m0" cx="980" cy="268" r="1.75" opacity="0.49"/>
+<circle class="disks disks--m1" cx="988" cy="268" r="1.75" opacity="0.514"/>
+<circle class="disks disks--m1" cx="996" cy="268" r="1.68" opacity="0.438"/>
+<circle class="disks disks--m1" cx="1004" cy="268" r="1.86" opacity="0.693"/>
+<circle class="disks disks--m1" cx="1012" cy="268" r="2.14" opacity="1"/>
+<circle class="disks disks--m2" cx="804" cy="276" r="2.36" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="276" r="1.82" opacity="0.647"/>
+<circle class="disks disks--m2" cx="820" cy="276" r="1.74" opacity="0.505"/>
+<circle class="disks disks--m2" cx="828" cy="276" r="1.73" opacity="0.502"/>
+<circle class="disks disks--m2" cx="836" cy="276" r="1.72" opacity="0.487"/>
+<circle class="disks disks--m2" cx="844" cy="276" r="1.73" opacity="0.505"/>
+<circle class="disks" cx="852" cy="276" r="1.74" opacity="0.461"/>
+<circle class="disks" cx="860" cy="276" r="1.66" opacity="0.382"/>
+<circle class="disks" cx="868" cy="276" r="1.7" opacity="0.422"/>
+<circle class="disks" cx="876" cy="276" r="1.73" opacity="0.447"/>
+<circle class="disks" cx="884" cy="276" r="1.67" opacity="0.39"/>
+<circle class="disks" cx="892" cy="276" r="1.69" opacity="0.407"/>
+<circle class="disks" cx="900" cy="276" r="1.74" opacity="0.459"/>
+<circle class="disks" cx="908" cy="276" r="1.7" opacity="0.417"/>
+<circle class="disks" cx="916" cy="276" r="1.65" opacity="0.375"/>
+<circle class="disks" cx="924" cy="276" r="1.68" opacity="0.399"/>
+<circle class="disks" cx="932" cy="276" r="1.73" opacity="0.451"/>
+<circle class="disks" cx="940" cy="276" r="1.73" opacity="0.446"/>
+<circle class="disks disks--m0" cx="948" cy="276" r="1.73" opacity="0.475"/>
+<circle class="disks disks--m0" cx="956" cy="276" r="1.72" opacity="0.465"/>
+<circle class="disks disks--m0" cx="964" cy="276" r="1.7" opacity="0.444"/>
+<circle class="disks disks--m0" cx="972" cy="276" r="1.74" opacity="0.484"/>
+<circle class="disks disks--m0" cx="980" cy="276" r="1.68" opacity="0.421"/>
+<circle class="disks disks--m1" cx="988" cy="276" r="1.71" opacity="0.471"/>
+<circle class="disks disks--m1" cx="996" cy="276" r="1.69" opacity="0.45"/>
+<circle class="disks disks--m1" cx="1004" cy="276" r="1.79" opacity="0.596"/>
+<circle class="disks disks--m1" cx="1012" cy="276" r="2.29" opacity="1"/>
+<circle class="disks disks--m2" cx="804" cy="284" r="2.1" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="284" r="2.05" opacity="1"/>
+<circle class="disks disks--m2" cx="820" cy="284" r="1.78" opacity="0.552"/>
+<circle class="disks disks--m2" cx="828" cy="284" r="1.76" opacity="0.529"/>
+<circle class="disks disks--m2" cx="836" cy="284" r="1.78" opacity="0.562"/>
+<circle class="disks disks--m2" cx="844" cy="284" r="1.69" opacity="0.457"/>
+<circle class="disks" cx="852" cy="284" r="1.69" opacity="0.413"/>
+<circle class="disks" cx="860" cy="284" r="1.73" opacity="0.448"/>
+<circle class="disks" cx="868" cy="284" r="1.67" opacity="0.388"/>
+<circle class="disks" cx="876" cy="284" r="1.72" opacity="0.444"/>
+<circle class="disks" cx="884" cy="284" r="1.75" opacity="0.47"/>
+<circle class="disks" cx="892" cy="284" r="1.66" opacity="0.376"/>
+<circle class="disks" cx="900" cy="284" r="1.75" opacity="0.467"/>
+<circle class="disks" cx="908" cy="284" r="1.74" opacity="0.464"/>
+<circle class="disks" cx="916" cy="284" r="1.67" opacity="0.394"/>
+<circle class="disks" cx="924" cy="284" r="1.69" opacity="0.408"/>
+<circle class="disks" cx="932" cy="284" r="1.71" opacity="0.432"/>
+<circle class="disks" cx="940" cy="284" r="1.66" opacity="0.38"/>
+<circle class="disks disks--m0" cx="948" cy="284" r="1.72" opacity="0.461"/>
+<circle class="disks disks--m0" cx="956" cy="284" r="1.75" opacity="0.494"/>
+<circle class="disks disks--m0" cx="964" cy="284" r="1.68" opacity="0.421"/>
+<circle class="disks disks--m0" cx="972" cy="284" r="1.74" opacity="0.486"/>
+<circle class="disks disks--m0" cx="980" cy="284" r="1.74" opacity="0.484"/>
+<circle class="disks disks--m1" cx="988" cy="284" r="1.73" opacity="0.489"/>
+<circle class="disks disks--m1" cx="996" cy="284" r="1.65" opacity="0.407"/>
+<circle class="disks disks--m1" cx="1004" cy="284" r="2.07" opacity="1"/>
+<circle class="disks disks--m1" cx="1012" cy="284" r="2.05" opacity="0.946"/>
+<circle class="disks disks--m2" cx="804" cy="292" r="2.13" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="292" r="1.92" opacity="0.798"/>
+<circle class="disks disks--m2" cx="820" cy="292" r="1.93" opacity="1"/>
+<circle class="disks disks--m2" cx="828" cy="292" r="1.9" opacity="1"/>
+<circle class="disks disks--m2" cx="836" cy="292" r="1.87" opacity="1"/>
+<circle class="disks disks--m2" cx="844" cy="292" r="1.74" opacity="0.511"/>
+<circle class="disks" cx="852" cy="292" r="1.73" opacity="0.454"/>
+<circle class="disks" cx="860" cy="292" r="1.71" opacity="0.429"/>
+<circle class="disks" cx="868" cy="292" r="1.71" opacity="0.433"/>
+<circle class="disks" cx="876" cy="292" r="1.65" opacity="0.371"/>
+<circle class="disks" cx="884" cy="292" r="1.65" opacity="0.375"/>
+<circle class="disks" cx="892" cy="292" r="1.71" opacity="0.432"/>
+<circle class="disks" cx="900" cy="292" r="1.7" opacity="0.416"/>
+<circle class="disks" cx="908" cy="292" r="1.72" opacity="0.438"/>
+<circle class="disks" cx="916" cy="292" r="1.72" opacity="0.437"/>
+<circle class="disks" cx="924" cy="292" r="1.7" opacity="0.417"/>
+<circle class="disks" cx="932" cy="292" r="1.75" opacity="0.47"/>
+<circle class="disks" cx="940" cy="292" r="1.65" opacity="0.372"/>
+<circle class="disks disks--m0" cx="948" cy="292" r="1.68" opacity="0.423"/>
+<circle class="disks disks--m0" cx="956" cy="292" r="1.7" opacity="0.443"/>
+<circle class="disks disks--m0" cx="964" cy="292" r="1.73" opacity="0.468"/>
+<circle class="disks disks--m0" cx="972" cy="292" r="1.67" opacity="0.406"/>
+<circle class="disks disks--m0" cx="980" cy="292" r="1.92" opacity="1"/>
+<circle class="disks disks--m1" cx="988" cy="292" r="1.92" opacity="1"/>
+<circle class="disks disks--m1" cx="996" cy="292" r="1.85" opacity="1"/>
+<circle class="disks disks--m1" cx="1004" cy="292" r="1.8" opacity="0.612"/>
+<circle class="disks disks--m1" cx="1012" cy="292" r="2.15" opacity="1"/>
+<circle class="disks disks--m2" cx="804" cy="300" r="2.1" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="300" r="1.84" opacity="0.668"/>
+<circle class="disks disks--m2" cx="820" cy="300" r="1.75" opacity="0.518"/>
+<circle class="disks disks--m2" cx="828" cy="300" r="1.75" opacity="0.524"/>
+<circle class="disks disks--m2" cx="836" cy="300" r="1.87" opacity="1"/>
+<circle class="disks disks--m2" cx="844" cy="300" r="1.92" opacity="1"/>
+<circle class="disks" cx="852" cy="300" r="1.92" opacity="1"/>
+<circle class="disks" cx="860" cy="300" r="1.89" opacity="1"/>
+<circle class="disks" cx="868" cy="300" r="1.84" opacity="1"/>
+<circle class="disks" cx="876" cy="300" r="1.86" opacity="1"/>
+<circle class="disks" cx="884" cy="300" r="1.9" opacity="1"/>
+<circle class="disks" cx="892" cy="300" r="1.91" opacity="1"/>
+<circle class="disks" cx="900" cy="300" r="1.82" opacity="1"/>
+<circle class="disks" cx="908" cy="300" r="1.73" opacity="0.447"/>
+<circle class="disks" cx="916" cy="300" r="1.87" opacity="1"/>
+<circle class="disks" cx="924" cy="300" r="1.92" opacity="1"/>
+<circle class="disks" cx="932" cy="300" r="1.92" opacity="1"/>
+<circle class="disks" cx="940" cy="300" r="1.93" opacity="1"/>
+<circle class="disks disks--m0" cx="948" cy="300" r="1.89" opacity="1"/>
+<circle class="disks disks--m0" cx="956" cy="300" r="1.86" opacity="1"/>
+<circle class="disks disks--m0" cx="964" cy="300" r="1.92" opacity="1"/>
+<circle class="disks disks--m0" cx="972" cy="300" r="1.88" opacity="1"/>
+<circle class="disks disks--m0" cx="980" cy="300" r="1.9" opacity="1"/>
+<circle class="disks disks--m1" cx="988" cy="300" r="1.72" opacity="0.486"/>
+<circle class="disks disks--m1" cx="996" cy="300" r="1.69" opacity="0.454"/>
+<circle class="disks disks--m1" cx="1004" cy="300" r="1.88" opacity="0.723"/>
+<circle class="disks disks--m1" cx="1012" cy="300" r="2.1" opacity="1"/>
+<circle class="disks disks--m2" cx="804" cy="308" r="2.2" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="308" r="1.85" opacity="0.679"/>
+<circle class="disks disks--m2" cx="820" cy="308" r="1.75" opacity="0.52"/>
+<circle class="disks disks--m2" cx="828" cy="308" r="1.74" opacity="0.515"/>
+<circle class="disks disks--m2" cx="836" cy="308" r="1.71" opacity="0.479"/>
+<circle class="disks disks--m2" cx="844" cy="308" r="1.72" opacity="0.482"/>
+<circle class="disks" cx="852" cy="308" r="1.71" opacity="0.432"/>
+<circle class="disks" cx="860" cy="308" r="1.74" opacity="0.455"/>
+<circle class="disks" cx="868" cy="308" r="1.68" opacity="0.403"/>
+<circle class="disks" cx="876" cy="308" r="1.92" opacity="1"/>
+<circle class="disks" cx="884" cy="308" r="1.85" opacity="1"/>
+<circle class="disks" cx="892" cy="308" r="1.89" opacity="1"/>
+<circle class="disks" cx="900" cy="308" r="1.82" opacity="1"/>
+<circle class="disks" cx="908" cy="308" r="1.84" opacity="1"/>
+<circle class="disks" cx="916" cy="308" r="1.87" opacity="1"/>
+<circle class="disks" cx="924" cy="308" r="1.9" opacity="1"/>
+<circle class="disks" cx="932" cy="308" r="1.88" opacity="1"/>
+<circle class="disks" cx="940" cy="308" r="1.89" opacity="1"/>
+<circle class="disks disks--m0" cx="948" cy="308" r="1.66" opacity="0.396"/>
+<circle class="disks disks--m0" cx="956" cy="308" r="1.68" opacity="0.417"/>
+<circle class="disks disks--m0" cx="964" cy="308" r="1.73" opacity="0.468"/>
+<circle class="disks disks--m0" cx="980" cy="308" r="1.72" opacity="0.466"/>
+<circle class="disks disks--m1" cx="996" cy="308" r="1.74" opacity="0.504"/>
+<circle class="disks disks--m1" cx="1004" cy="308" r="1.84" opacity="0.672"/>
+<circle class="disks disks--m1" cx="1012" cy="308" r="2.11" opacity="1"/>
+<circle class="disks disks--m2" cx="804" cy="316" r="2.09" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="316" r="1.9" opacity="0.769"/>
+<circle class="disks disks--m2" cx="820" cy="316" r="1.72" opacity="0.483"/>
+<circle class="disks disks--m2" cx="828" cy="316" r="1.78" opacity="0.552"/>
+<circle class="disks disks--m2" cx="836" cy="316" r="1.73" opacity="0.502"/>
+<circle class="disks disks--m2" cx="844" cy="316" r="1.74" opacity="0.506"/>
+<circle class="disks" cx="852" cy="316" r="1.67" opacity="0.393"/>
+<circle class="disks" cx="860" cy="316" r="1.68" opacity="0.398"/>
+<circle class="disks" cx="868" cy="316" r="1.71" opacity="0.428"/>
+<circle class="disks" cx="876" cy="316" r="1.75" opacity="0.47"/>
+<circle class="disks" cx="884" cy="316" r="1.74" opacity="0.464"/>
+<circle class="disks" cx="892" cy="316" r="1.74" opacity="0.458"/>
+<circle class="disks" cx="900" cy="316" r="1.7" opacity="0.418"/>
+<circle class="disks" cx="908" cy="316" r="1.73" opacity="0.445"/>
+<circle class="disks" cx="916" cy="316" r="1.72" opacity="0.438"/>
+<circle class="disks" cx="924" cy="316" r="1.66" opacity="0.378"/>
+<circle class="disks" cx="932" cy="316" r="1.71" opacity="0.425"/>
+<circle class="disks" cx="940" cy="316" r="1.69" opacity="0.411"/>
+<circle class="disks disks--m0" cx="948" cy="316" r="1.7" opacity="0.441"/>
+<circle class="disks disks--m0" cx="956" cy="316" r="1.69" opacity="0.433"/>
+<circle class="disks disks--m0" cx="964" cy="316" r="1.75" opacity="0.49"/>
+<circle class="disks disks--m0" cx="980" cy="316" r="1.7" opacity="0.436"/>
+<circle class="disks disks--m1" cx="996" cy="316" r="1.66" opacity="0.422"/>
+<circle class="disks disks--m1" cx="1004" cy="316" r="1.81" opacity="0.622"/>
+<circle class="disks disks--m1" cx="1012" cy="316" r="2.14" opacity="1"/>
+<circle class="disks disks--m2" cx="804" cy="324" r="2.09" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="324" r="1.82" opacity="0.636"/>
+<circle class="disks disks--m2" cx="820" cy="324" r="1.75" opacity="0.522"/>
+<circle class="disks disks--m2" cx="828" cy="324" r="1.72" opacity="0.489"/>
+<circle class="disks disks--m2" cx="836" cy="324" r="1.75" opacity="0.517"/>
+<circle class="disks disks--m2" cx="844" cy="324" r="1.77" opacity="0.547"/>
+<circle class="disks" cx="852" cy="324" r="1.69" opacity="0.406"/>
+<circle class="disks" cx="860" cy="324" r="1.72" opacity="0.444"/>
+<circle class="disks" cx="868" cy="324" r="1.72" opacity="0.439"/>
+<circle class="disks" cx="876" cy="324" r="1.74" opacity="0.463"/>
+<circle class="disks" cx="884" cy="324" r="1.71" opacity="0.43"/>
+<circle class="disks" cx="892" cy="324" r="1.7" opacity="0.421"/>
+<circle class="disks" cx="900" cy="324" r="1.69" opacity="0.407"/>
+<circle class="disks" cx="908" cy="324" r="1.67" opacity="0.394"/>
+<circle class="disks" cx="916" cy="324" r="1.68" opacity="0.4"/>
+<circle class="disks" cx="924" cy="324" r="1.71" opacity="0.434"/>
+<circle class="disks" cx="932" cy="324" r="1.72" opacity="0.439"/>
+<circle class="disks" cx="940" cy="324" r="1.74" opacity="0.462"/>
+<circle class="disks disks--m0" cx="948" cy="324" r="1.68" opacity="0.425"/>
+<circle class="disks disks--m0" cx="956" cy="324" r="1.66" opacity="0.404"/>
+<circle class="disks disks--m0" cx="964" cy="324" r="1.73" opacity="0.469"/>
+<circle class="disks disks--m0" cx="972" cy="324" r="1.68" opacity="0.421"/>
+<circle class="disks disks--m0" cx="980" cy="324" r="1.69" opacity="0.432"/>
+<circle class="disks disks--m1" cx="988" cy="324" r="1.66" opacity="0.417"/>
+<circle class="disks disks--m1" cx="996" cy="324" r="1.68" opacity="0.446"/>
+<circle class="disks disks--m1" cx="1004" cy="324" r="1.87" opacity="0.711"/>
+<circle class="disks disks--m1" cx="1012" cy="324" r="2.14" opacity="1"/>
+<circle class="disks disks--m2" cx="804" cy="332" r="2.35" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="332" r="1.82" opacity="0.638"/>
+<circle class="disks disks--m2" cx="820" cy="332" r="1.78" opacity="0.555"/>
+<circle class="disks disks--m2" cx="828" cy="332" r="1.75" opacity="0.525"/>
+<circle class="disks disks--m2" cx="836" cy="332" r="1.73" opacity="0.501"/>
+<circle class="disks disks--m2" cx="844" cy="332" r="1.7" opacity="0.468"/>
+<circle class="disks" cx="852" cy="332" r="1.66" opacity="0.379"/>
+<circle class="disks" cx="860" cy="332" r="1.74" opacity="0.46"/>
+<circle class="disks" cx="868" cy="332" r="1.68" opacity="0.403"/>
+<circle class="disks" cx="876" cy="332" r="1.71" opacity="0.431"/>
+<circle class="disks" cx="884" cy="332" r="1.73" opacity="0.452"/>
+<circle class="disks" cx="892" cy="332" r="1.65" opacity="0.374"/>
+<circle class="disks" cx="900" cy="332" r="1.69" opacity="0.408"/>
+<circle class="disks" cx="908" cy="332" r="1.75" opacity="0.468"/>
+<circle class="disks" cx="916" cy="332" r="1.74" opacity="0.456"/>
+<circle class="disks" cx="924" cy="332" r="1.7" opacity="0.424"/>
+<circle class="disks" cx="932" cy="332" r="1.75" opacity="0.466"/>
+<circle class="disks" cx="940" cy="332" r="1.66" opacity="0.381"/>
+<circle class="disks disks--m0" cx="948" cy="332" r="1.69" opacity="0.426"/>
+<circle class="disks disks--m0" cx="956" cy="332" r="1.66" opacity="0.4"/>
+<circle class="disks disks--m0" cx="964" cy="332" r="1.69" opacity="0.431"/>
+<circle class="disks disks--m0" cx="972" cy="332" r="1.75" opacity="0.488"/>
+<circle class="disks disks--m0" cx="980" cy="332" r="1.7" opacity="0.438"/>
+<circle class="disks disks--m1" cx="988" cy="332" r="1.65" opacity="0.407"/>
+<circle class="disks disks--m1" cx="996" cy="332" r="1.7" opacity="0.458"/>
+<circle class="disks disks--m1" cx="1004" cy="332" r="1.8" opacity="0.615"/>
+<circle class="disks disks--m1" cx="1012" cy="332" r="2.25" opacity="1"/>
+<circle class="disks disks--m2" cx="804" cy="340" r="2.1" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="340" r="2.05" opacity="1"/>
+<circle class="disks disks--m2" cx="820" cy="340" r="1.75" opacity="0.527"/>
+<circle class="disks disks--m2" cx="828" cy="340" r="1.74" opacity="0.514"/>
+<circle class="disks disks--m2" cx="836" cy="340" r="1.77" opacity="0.542"/>
+<circle class="disks disks--m2" cx="844" cy="340" r="1.73" opacity="0.505"/>
+<circle class="disks" cx="852" cy="340" r="1.71" opacity="0.426"/>
+<circle class="disks" cx="860" cy="340" r="1.68" opacity="0.404"/>
+<circle class="disks" cx="868" cy="340" r="1.68" opacity="0.405"/>
+<circle class="disks" cx="876" cy="340" r="1.74" opacity="0.463"/>
+<circle class="disks" cx="884" cy="340" r="1.7" opacity="0.418"/>
+<circle class="disks" cx="892" cy="340" r="1.66" opacity="0.385"/>
+<circle class="disks" cx="900" cy="340" r="1.71" opacity="0.433"/>
+<circle class="disks" cx="908" cy="340" r="1.66" opacity="0.381"/>
+<circle class="disks" cx="916" cy="340" r="1.65" opacity="0.373"/>
+<circle class="disks" cx="924" cy="340" r="1.65" opacity="0.372"/>
+<circle class="disks" cx="932" cy="340" r="1.72" opacity="0.439"/>
+<circle class="disks" cx="940" cy="340" r="1.68" opacity="0.405"/>
+<circle class="disks disks--m0" cx="948" cy="340" r="1.66" opacity="0.403"/>
+<circle class="disks disks--m0" cx="956" cy="340" r="1.72" opacity="0.461"/>
+<circle class="disks disks--m0" cx="964" cy="340" r="1.75" opacity="0.488"/>
+<circle class="disks disks--m0" cx="972" cy="340" r="1.73" opacity="0.477"/>
+<circle class="disks disks--m0" cx="980" cy="340" r="1.71" opacity="0.449"/>
+<circle class="disks disks--m1" cx="988" cy="340" r="1.67" opacity="0.43"/>
+<circle class="disks disks--m1" cx="996" cy="340" r="1.71" opacity="0.472"/>
+<circle class="disks disks--m1" cx="1004" cy="340" r="2.06" opacity="1"/>
+<circle class="disks disks--m1" cx="1012" cy="340" r="2.08" opacity="1"/>
+<circle class="disks disks--m2" cx="804" cy="348" r="2.19" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="348" r="1.84" opacity="0.674"/>
+<circle class="disks disks--m2" cx="820" cy="348" r="1.85" opacity="1"/>
+<circle class="disks disks--m2" cx="828" cy="348" r="1.91" opacity="1"/>
+<circle class="disks disks--m2" cx="836" cy="348" r="1.9" opacity="1"/>
+<circle class="disks disks--m2" cx="844" cy="348" r="1.76" opacity="0.531"/>
+<circle class="disks" cx="852" cy="348" r="1.75" opacity="0.467"/>
+<circle class="disks" cx="860" cy="348" r="1.74" opacity="0.462"/>
+<circle class="disks" cx="868" cy="348" r="1.66" opacity="0.382"/>
+<circle class="disks" cx="876" cy="348" r="1.71" opacity="0.433"/>
+<circle class="disks" cx="884" cy="348" r="1.72" opacity="0.441"/>
+<circle class="disks" cx="892" cy="348" r="1.72" opacity="0.435"/>
+<circle class="disks" cx="900" cy="348" r="1.74" opacity="0.456"/>
+<circle class="disks" cx="908" cy="348" r="1.7" opacity="0.416"/>
+<circle class="disks" cx="916" cy="348" r="1.74" opacity="0.457"/>
+<circle class="disks" cx="924" cy="348" r="1.69" opacity="0.412"/>
+<circle class="disks" cx="932" cy="348" r="1.67" opacity="0.395"/>
+<circle class="disks" cx="940" cy="348" r="1.71" opacity="0.43"/>
+<circle class="disks disks--m0" cx="948" cy="348" r="1.74" opacity="0.477"/>
+<circle class="disks disks--m0" cx="956" cy="348" r="1.72" opacity="0.458"/>
+<circle class="disks disks--m0" cx="964" cy="348" r="1.67" opacity="0.412"/>
+<circle class="disks disks--m0" cx="972" cy="348" r="1.69" opacity="0.429"/>
+<circle class="disks disks--m0" cx="980" cy="348" r="1.88" opacity="1"/>
+<circle class="disks disks--m1" cx="988" cy="348" r="1.81" opacity="1"/>
+<circle class="disks disks--m1" cx="996" cy="348" r="1.92" opacity="1"/>
+<circle class="disks disks--m1" cx="1004" cy="348" r="1.85" opacity="0.686"/>
+<circle class="disks disks--m1" cx="1012" cy="348" r="2.12" opacity="1"/>
+<circle class="disks disks--m2" cx="804" cy="356" r="2.2" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="356" r="1.91" opacity="0.772"/>
+<circle class="disks disks--m2" cx="820" cy="356" r="1.74" opacity="0.512"/>
+<circle class="disks disks--m2" cx="828" cy="356" r="1.75" opacity="0.522"/>
+<circle class="disks disks--m2" cx="836" cy="356" r="1.9" opacity="1"/>
+<circle class="disks disks--m2" cx="844" cy="356" r="1.9" opacity="1"/>
+<circle class="disks" cx="852" cy="356" r="1.9" opacity="1"/>
+<circle class="disks" cx="860" cy="356" r="1.84" opacity="1"/>
+<circle class="disks" cx="868" cy="356" r="1.84" opacity="1"/>
+<circle class="disks" cx="876" cy="356" r="1.89" opacity="1"/>
+<circle class="disks" cx="884" cy="356" r="1.85" opacity="1"/>
+<circle class="disks" cx="892" cy="356" r="1.9" opacity="1"/>
+<circle class="disks" cx="900" cy="356" r="1.88" opacity="1"/>
+<circle class="disks" cx="908" cy="356" r="1.72" opacity="0.444"/>
+<circle class="disks" cx="916" cy="356" r="1.82" opacity="1"/>
+<circle class="disks" cx="924" cy="356" r="1.82" opacity="1"/>
+<circle class="disks" cx="932" cy="356" r="1.85" opacity="1"/>
+<circle class="disks" cx="940" cy="356" r="1.87" opacity="1"/>
+<circle class="disks disks--m0" cx="948" cy="356" r="1.85" opacity="1"/>
+<circle class="disks disks--m0" cx="956" cy="356" r="1.88" opacity="1"/>
+<circle class="disks disks--m0" cx="964" cy="356" r="1.84" opacity="1"/>
+<circle class="disks disks--m0" cx="972" cy="356" r="1.91" opacity="1"/>
+<circle class="disks disks--m0" cx="980" cy="356" r="1.84" opacity="1"/>
+<circle class="disks disks--m1" cx="988" cy="356" r="1.73" opacity="0.491"/>
+<circle class="disks disks--m1" cx="996" cy="356" r="1.65" opacity="0.411"/>
+<circle class="disks disks--m1" cx="1004" cy="356" r="1.86" opacity="0.699"/>
+<circle class="disks disks--m1" cx="1012" cy="356" r="2.15" opacity="1"/>
+<circle class="disks disks--m2" cx="804" cy="364" r="2.2" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="364" r="1.91" opacity="0.782"/>
+<circle class="disks disks--m2" cx="820" cy="364" r="1.73" opacity="0.504"/>
+<circle class="disks disks--m2" cx="828" cy="364" r="1.69" opacity="0.448"/>
+<circle class="disks disks--m2" cx="836" cy="364" r="1.75" opacity="0.524"/>
+<circle class="disks disks--m2" cx="844" cy="364" r="1.7" opacity="0.463"/>
+<circle class="disks" cx="852" cy="364" r="1.67" opacity="0.394"/>
+<circle class="disks" cx="860" cy="364" r="1.66" opacity="0.377"/>
+<circle class="disks" cx="868" cy="364" r="1.65" opacity="0.37"/>
+<circle class="disks" cx="876" cy="364" r="1.87" opacity="1"/>
+<circle class="disks" cx="884" cy="364" r="1.85" opacity="1"/>
+<circle class="disks" cx="892" cy="364" r="1.89" opacity="1"/>
+<circle class="disks" cx="900" cy="364" r="1.92" opacity="1"/>
+<circle class="disks" cx="908" cy="364" r="1.85" opacity="1"/>
+<circle class="disks" cx="916" cy="364" r="1.86" opacity="1"/>
+<circle class="disks" cx="924" cy="364" r="1.9" opacity="1"/>
+<circle class="disks" cx="932" cy="364" r="1.86" opacity="1"/>
+<circle class="disks" cx="940" cy="364" r="1.88" opacity="1"/>
+<circle class="disks disks--m0" cx="948" cy="364" r="1.65" opacity="0.39"/>
+<circle class="disks disks--m0" cx="956" cy="364" r="1.71" opacity="0.456"/>
+<circle class="disks disks--m0" cx="964" cy="364" r="1.7" opacity="0.443"/>
+<circle class="disks disks--m0" cx="980" cy="364" r="1.75" opacity="0.494"/>
+<circle class="disks disks--m1" cx="996" cy="364" r="1.74" opacity="0.508"/>
+<circle class="disks disks--m1" cx="1004" cy="364" r="1.8" opacity="0.604"/>
+<circle class="disks disks--m1" cx="1012" cy="364" r="2.09" opacity="1"/>
+<circle class="disks disks--m2" cx="804" cy="372" r="2.17" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="372" r="1.85" opacity="0.692"/>
+<circle class="disks disks--m2" cx="820" cy="372" r="1.77" opacity="0.546"/>
+<circle class="disks disks--m2" cx="828" cy="372" r="1.72" opacity="0.492"/>
+<circle class="disks disks--m2" cx="836" cy="372" r="1.69" opacity="0.459"/>
+<circle class="disks disks--m2" cx="844" cy="372" r="1.7" opacity="0.462"/>
+<circle class="disks" cx="852" cy="372" r="1.69" opacity="0.406"/>
+<circle class="disks" cx="860" cy="372" r="1.67" opacity="0.39"/>
+<circle class="disks" cx="868" cy="372" r="1.65" opacity="0.375"/>
+<circle class="disks" cx="876" cy="372" r="1.67" opacity="0.394"/>
+<circle class="disks" cx="884" cy="372" r="1.75" opacity="0.467"/>
+<circle class="disks" cx="892" cy="372" r="1.73" opacity="0.447"/>
+<circle class="disks" cx="900" cy="372" r="1.7" opacity="0.418"/>
+<circle class="disks" cx="908" cy="372" r="1.73" opacity="0.448"/>
+<circle class="disks" cx="916" cy="372" r="1.72" opacity="0.436"/>
+<circle class="disks" cx="924" cy="372" r="1.72" opacity="0.44"/>
+<circle class="disks" cx="932" cy="372" r="1.71" opacity="0.428"/>
+<circle class="disks" cx="940" cy="372" r="1.7" opacity="0.417"/>
+<circle class="disks disks--m0" cx="948" cy="372" r="1.73" opacity="0.473"/>
+<circle class="disks disks--m0" cx="956" cy="372" r="1.74" opacity="0.484"/>
+<circle class="disks disks--m0" cx="964" cy="372" r="1.69" opacity="0.429"/>
+<circle class="disks disks--m0" cx="980" cy="372" r="1.72" opacity="0.459"/>
+<circle class="disks disks--m1" cx="996" cy="372" r="1.68" opacity="0.443"/>
+<circle class="disks disks--m1" cx="1004" cy="372" r="1.84" opacity="0.665"/>
+<circle class="disks disks--m1" cx="1012" cy="372" r="2.04" opacity="0.921"/>
+<circle class="disks disks--m2" cx="804" cy="380" r="2.11" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="380" r="1.86" opacity="0.703"/>
+<circle class="disks disks--m2" cx="820" cy="380" r="1.74" opacity="0.514"/>
+<circle class="disks disks--m2" cx="828" cy="380" r="1.74" opacity="0.509"/>
+<circle class="disks disks--m2" cx="836" cy="380" r="1.71" opacity="0.472"/>
+<circle class="disks disks--m2" cx="844" cy="380" r="1.73" opacity="0.505"/>
+<circle class="disks" cx="852" cy="380" r="1.7" opacity="0.425"/>
+<circle class="disks" cx="860" cy="380" r="1.65" opacity="0.373"/>
+<circle class="disks" cx="868" cy="380" r="1.73" opacity="0.445"/>
+<circle class="disks" cx="876" cy="380" r="1.66" opacity="0.384"/>
+<circle class="disks" cx="884" cy="380" r="1.72" opacity="0.439"/>
+<circle class="disks" cx="892" cy="380" r="1.66" opacity="0.382"/>
+<circle class="disks" cx="900" cy="380" r="1.7" opacity="0.421"/>
+<circle class="disks" cx="908" cy="380" r="1.75" opacity="0.468"/>
+<circle class="disks" cx="916" cy="380" r="1.71" opacity="0.433"/>
+<circle class="disks" cx="924" cy="380" r="1.7" opacity="0.42"/>
+<circle class="disks" cx="932" cy="380" r="1.71" opacity="0.426"/>
+<circle class="disks" cx="940" cy="380" r="1.65" opacity="0.373"/>
+<circle class="disks disks--m0" cx="948" cy="380" r="1.74" opacity="0.485"/>
+<circle class="disks disks--m0" cx="956" cy="380" r="1.71" opacity="0.454"/>
+<circle class="disks disks--m0" cx="964" cy="380" r="1.74" opacity="0.477"/>
+<circle class="disks disks--m0" cx="972" cy="380" r="1.67" opacity="0.405"/>
+<circle class="disks disks--m0" cx="980" cy="380" r="1.69" opacity="0.43"/>
+<circle class="disks disks--m1" cx="988" cy="380" r="1.75" opacity="0.511"/>
+<circle class="disks disks--m1" cx="996" cy="380" r="1.66" opacity="0.424"/>
+<circle class="disks disks--m1" cx="1004" cy="380" r="1.86" opacity="0.688"/>
+<circle class="disks disks--m1" cx="1012" cy="380" r="2.08" opacity="0.997"/>
+<circle class="disks disks--m2" cx="804" cy="388" r="2.2" opacity="1"/>
+<circle class="disks disks--m2" cx="812" cy="388" r="2.07" opacity="1"/>
+<circle class="disks disks--m2" cx="820" cy="388" r="1.82" opacity="0.644"/>
+<circle class="disks disks--m2" cx="828" cy="388" r="1.78" opacity="0.584"/>
+<circle class="disks disks--m2" cx="836" cy="388" r="1.72" opacity="0.489"/>
+<circle class="disks disks--m2" cx="844" cy="388" r="1.74" opacity="0.515"/>
+<circle class="disks" cx="852" cy="388" r="1.74" opacity="0.46"/>
+<circle class="disks" cx="860" cy="388" r="1.72" opacity="0.44"/>
+<circle class="disks" cx="868" cy="388" r="1.69" opacity="0.407"/>
+<circle class="disks" cx="876" cy="388" r="1.74" opacity="0.46"/>
+<circle class="disks" cx="884" cy="388" r="1.75" opacity="0.466"/>
+<circle class="disks" cx="892" cy="388" r="1.69" opacity="0.414"/>
+<circle class="disks" cx="900" cy="388" r="1.73" opacity="0.45"/>
+<circle class="disks" cx="908" cy="388" r="1.68" opacity="0.401"/>
+<circle class="disks" cx="916" cy="388" r="1.74" opacity="0.458"/>
+<circle class="disks" cx="924" cy="388" r="1.74" opacity="0.458"/>
+<circle class="disks" cx="932" cy="388" r="1.74" opacity="0.457"/>
+<circle class="disks" cx="940" cy="388" r="1.66" opacity="0.381"/>
+<circle class="disks disks--m0" cx="948" cy="388" r="1.65" opacity="0.394"/>
+<circle class="disks disks--m0" cx="956" cy="388" r="1.71" opacity="0.45"/>
+<circle class="disks disks--m0" cx="964" cy="388" r="1.72" opacity="0.46"/>
+<circle class="disks disks--m0" cx="972" cy="388" r="1.68" opacity="0.422"/>
+<circle class="disks disks--m0" cx="980" cy="388" r="1.72" opacity="0.459"/>
+<circle class="disks disks--m1" cx="988" cy="388" r="1.75" opacity="0.54"/>
+<circle class="disks disks--m1" cx="996" cy="388" r="1.78" opacity="0.58"/>
+<circle class="disks disks--m1" cx="1004" cy="388" r="1.96" opacity="0.835"/>
+<circle class="disks disks--m1" cx="1012" cy="388" r="2.07" opacity="0.983"/>
+<circle class="disks disks--m2" cx="812" cy="396" r="2.13" opacity="1"/>
+<circle class="disks disks--m2" cx="820" cy="396" r="2.15" opacity="1"/>
+<circle class="disks disks--m2" cx="828" cy="396" r="1.98" opacity="0.879"/>
+<circle class="disks disks--m2" cx="836" cy="396" r="1.89" opacity="0.742"/>
+<circle class="disks disks--m2" cx="844" cy="396" r="1.9" opacity="0.762"/>
+<circle class="disks" cx="852" cy="396" r="1.79" opacity="0.536"/>
+<circle class="disks" cx="860" cy="396" r="1.66" opacity="0.376"/>
+<circle class="disks" cx="868" cy="396" r="1.74" opacity="0.459"/>
+<circle class="disks" cx="876" cy="396" r="1.75" opacity="0.468"/>
+<circle class="disks" cx="884" cy="396" r="1.71" opacity="0.43"/>
+<circle class="disks" cx="892" cy="396" r="1.74" opacity="0.464"/>
+<circle class="disks" cx="900" cy="396" r="1.73" opacity="0.448"/>
+<circle class="disks" cx="908" cy="396" r="1.68" opacity="0.397"/>
+<circle class="disks" cx="916" cy="396" r="1.73" opacity="0.447"/>
+<circle class="disks" cx="924" cy="396" r="1.72" opacity="0.435"/>
+<circle class="disks" cx="932" cy="396" r="1.7" opacity="0.415"/>
+<circle class="disks" cx="940" cy="396" r="1.72" opacity="0.438"/>
+<circle class="disks disks--m0" cx="948" cy="396" r="1.73" opacity="0.47"/>
+<circle class="disks disks--m0" cx="956" cy="396" r="1.66" opacity="0.402"/>
+<circle class="disks disks--m0" cx="964" cy="396" r="1.78" opacity="0.555"/>
+<circle class="disks disks--m0" cx="972" cy="396" r="1.85" opacity="0.648"/>
+<circle class="disks disks--m0" cx="980" cy="396" r="1.79" opacity="0.571"/>
+<circle class="disks disks--m1" cx="988" cy="396" r="2.02" opacity="0.936"/>
+<circle class="disks disks--m1" cx="996" cy="396" r="2.07" opacity="0.993"/>
+<circle class="disks disks--m1" cx="1004" cy="396" r="2.11" opacity="1"/>
+<circle class="disks disks--m2" cx="828" cy="404" r="2.16" opacity="1"/>
+<circle class="disks disks--m2" cx="836" cy="404" r="2.18" opacity="1"/>
+<circle class="disks disks--m2" cx="844" cy="404" r="2.14" opacity="1"/>
+<circle class="disks" cx="852" cy="404" r="1.98" opacity="0.781"/>
+<circle class="disks" cx="860" cy="404" r="1.8" opacity="0.548"/>
+<circle class="disks" cx="868" cy="404" r="1.83" opacity="0.593"/>
+<circle class="disks" cx="876" cy="404" r="1.87" opacity="0.642"/>
+<circle class="disks" cx="884" cy="404" r="1.89" opacity="0.668"/>
+<circle class="disks" cx="892" cy="404" r="1.81" opacity="0.562"/>
+<circle class="disks" cx="900" cy="404" r="1.82" opacity="0.579"/>
+<circle class="disks" cx="908" cy="404" r="1.83" opacity="0.591"/>
+<circle class="disks" cx="916" cy="404" r="1.85" opacity="0.618"/>
+<circle class="disks" cx="924" cy="404" r="1.87" opacity="0.647"/>
+<circle class="disks" cx="932" cy="404" r="1.79" opacity="0.543"/>
+<circle class="disks" cx="940" cy="404" r="1.83" opacity="0.597"/>
+<circle class="disks disks--m0" cx="948" cy="404" r="1.89" opacity="0.699"/>
+<circle class="disks disks--m0" cx="956" cy="404" r="1.8" opacity="0.579"/>
+<circle class="disks disks--m0" cx="964" cy="404" r="2.02" opacity="0.902"/>
+<circle class="disks disks--m0" cx="972" cy="404" r="2.13" opacity="1"/>
+<circle class="disks disks--m0" cx="980" cy="404" r="2.09" opacity="0.984"/>
+<circle class="disks disks--m1" cx="988" cy="404" r="2.1" opacity="1"/>
+<circle class="disks" cx="852" cy="412" r="2.15" opacity="1"/>
+<circle class="disks" cx="860" cy="412" r="2.05" opacity="0.86"/>
+<circle class="disks" cx="868" cy="412" r="2.12" opacity="0.989"/>
+<circle class="disks" cx="876" cy="412" r="2.05" opacity="0.855"/>
+<circle class="disks" cx="884" cy="412" r="2.05" opacity="0.856"/>
+<circle class="disks" cx="892" cy="412" r="2.09" opacity="0.924"/>
+<circle class="disks" cx="900" cy="412" r="2.04" opacity="0.85"/>
+<circle class="disks" cx="908" cy="412" r="2.11" opacity="0.962"/>
+<circle class="disks" cx="916" cy="412" r="2.05" opacity="0.859"/>
+<circle class="disks" cx="924" cy="412" r="2.08" opacity="0.916"/>
+<circle class="disks" cx="932" cy="412" r="2.15" opacity="1"/>
+<circle class="disks" cx="940" cy="412" r="2.14" opacity="1"/>
+<circle class="disks disks--m0" cx="948" cy="412" r="2.08" opacity="0.96"/>
+<circle class="disks disks--m0" cx="956" cy="412" r="2.1" opacity="0.99"/>
+<circle class="disks disks--m0" cx="964" cy="412" r="2.12" opacity="1"/>
+</g>
+<g id="layer-leds">
+<circle class="leds" cx="972" cy="252" r="2.2" opacity="1"/>
+<circle class="leds" cx="988" cy="252" r="2.2" opacity="1"/>
+<circle class="leds" cx="972" cy="260" r="2.2" opacity="1"/>
+<circle class="leds" cx="988" cy="260" r="2.2" opacity="1"/>
+<circle class="leds" cx="972" cy="308" r="2.2" opacity="1"/>
+<circle class="leds" cx="988" cy="308" r="2.2" opacity="1"/>
+<circle class="leds" cx="972" cy="316" r="2.2" opacity="1"/>
+<circle class="leds" cx="988" cy="316" r="2.2" opacity="1"/>
+<circle class="leds" cx="972" cy="364" r="2.2" opacity="1"/>
+<circle class="leds" cx="988" cy="364" r="2.2" opacity="1"/>
+<circle class="leds" cx="972" cy="372" r="2.2" opacity="1"/>
+<circle class="leds" cx="988" cy="372" r="2.2" opacity="1"/>
+</g>
+</svg>

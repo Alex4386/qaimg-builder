@@ -1,4 +1,6 @@
-# Qemu GuestAgent Image Builder
+<p align="center">
+  <img src=".github/banner.expanded.svg" alt="qaimg-builder: cloud-init images with qemu-guest-agent, for OpenStack, Proxmox VE and more" width="1280" />
+</p>
 
 This is a collection of scripts to build cloudinit images with `qemu-guest-agent` installed with [`qimi`](https://github.com/packetstream-llc/qimi). for better integration with cloud platforms like OpenStack, Proxmox VE, etc.
 
